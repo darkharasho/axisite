@@ -4,6 +4,7 @@ import Base from '../layouts/Base.astro';
 import AppCard from '../components/AppCard.astro';
 import { CATEGORIES, CATEGORY_META } from '../lib/categories';
 import Hero from '../components/Hero.astro';
+import SuiteMap from '../components/SuiteMap.astro';
 import '../styles/home.css';
 
 const apps = await getCollection('apps');
@@ -22,6 +23,7 @@ const byCategory = CATEGORIES
 ---
 <Base title="axi — the suite">
   <Hero />
+  <SuiteMap />
 
   <div class="site-filters" data-filter-mount></div>
 

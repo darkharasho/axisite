@@ -68,6 +68,43 @@ describe('hero', () => {
   });
 });
 
+describe('suite map', () => {
+  const mapHtml = () => {
+    const html = read('index.html');
+    const start = html.indexOf('data-section="map"');
+    const next = html.indexOf('data-section=', start + 1);
+    return html.slice(start, next === -1 ? undefined : next);
+  };
+
+  it('follows the hero', () => {
+    const html = read('index.html');
+    expect(html.indexOf('data-section="hero"')).toBeLessThan(html.indexOf('data-section="map"'));
+  });
+
+  it('draws the lanes in order', () => {
+    const map = mapHtml();
+    const order = ['in-game', 'beside', 'discord', 'guild'].map((l) => map.indexOf(`data-lane="${l}"`));
+    expect(order.every((i) => i > 0)).toBe(true);
+    expect([...order].sort((a, b) => a - b)).toEqual(order);
+  });
+
+  it('badges AxiDPS with its plugin count', () => {
+    const count = JSON.parse(readFileSync(resolve(root, 'data/plugins.json'), 'utf8')).length;
+    expect(mapHtml()).toContain(`+${count} plugins`);
+  });
+
+  it('leaves hidden apps and reference sites off the map', () => {
+    const map = mapHtml();
+    expect(map).not.toContain('/apps/arcdps-team-breakdown');
+    expect(map).not.toContain('/apps/arcdps-wiki');
+    expect(map).not.toContain('/apps/axi-design');
+  });
+
+  it('ends with AxiOM as the thing that installs it all', () => {
+    expect(mapHtml()).toMatch(/Installs all of it[\s\S]*href="\/apps\/axiom\/"/);
+  });
+});
+
 describe('landing page', () => {
   it('server-renders a card for every app', () => {
     const html = read('index.html');

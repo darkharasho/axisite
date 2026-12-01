@@ -1,0 +1,55 @@
+---
+import { getCollection } from 'astro:content';
+import { glyph, glyphColor, groupByLane, LANE_META, MAP_LANES } from '../lib/lanes';
+import { loadPlugins } from '../lib/plugins';
+
+const apps = await getCollection('apps');
+const groups = groupByLane(apps);
+const lanes = MAP_LANES
+  .map((lane) => ({ lane, label: LANE_META[lane].label, items: groups.find((g) => g.key === lane)?.items ?? [] }))
+  .filter((l) => l.items.length > 0);
+const axiom = apps.find((a) => a.id === 'axiom');
+const pluginCount = loadPlugins().length;
+
+// What moves from one lane to the next. The last gap is a bare arrow.
+const flows: Record<string, string> = { 'in-game': 'combat logs', beside: 'reports' };
+---
+<section class="site-map" data-section="map" aria-labelledby="map-title">
+  <h2 id="map-title">From your fight to your Discord.</h2>
+  <div class="site-map__lanes">
+    {lanes.map((l, i) => (
+      <>
+        <div class="site-lane" data-lane={l.lane}>
+          <span class="site-lane__label">{l.label}</span>
+          <div class="site-lane__nodes">
+            {l.items.map((app) => (
+              <span class:list={['site-node', app.data.featured && 'site-node--hot']}>
+                <a class="site-node__link" href={`/apps/${app.id}/`}>
+                  {app.data.icon
+                    ? <img src={`/icons/${app.data.icon}`} alt="" width="24" height="24" />
+                    : <span class="site-node__glyph" style={`background:${glyphColor(app.id, app.data.color)}`}>{glyph(app.data.name)}</span>}
+                  {app.data.name}
+                </a>
+                {app.id === 'axidps' && pluginCount > 0 && (
+                  <a class="axi-chip axi-chip--accent site-node__chip" href="#plugins">+{pluginCount} plugins</a>
+                )}
+              </span>
+            ))}
+          </div>
+        </div>
+        {i < lanes.length - 1 && (
+          <div class="site-flow" aria-hidden="true"><b>&darr;</b>{flows[l.lane] ?? ''}</div>
+        )}
+      </>
+    ))}
+  </div>
+  {axiom && !axiom.data.hidden && (
+    <p class="site-map__foot">
+      <span>Installs all of it:</span>
+      <a class="site-node__link" href="/apps/axiom/">
+        {axiom.data.icon && <img src={`/icons/${axiom.data.icon}`} alt="" width="24" height="24" />}
+        {axiom.data.name}
+      </a>
+    </p>
+  )}
+</section>
