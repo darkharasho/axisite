@@ -1,0 +1,54 @@
+[
+  {
+    "id": "darkharasho.death-recap",
+    "name": "Death Recap",
+    "author": "darkharasho",
+    "description": "Shows what killed you: when you die, a card above the middle of the screen names who finished and downed you, your last seconds and what led there. Clicks pass through it.",
+    "repo": "darkharasho/axidps-death-recap",
+    "version": "0.1.4",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-death-recap/v0.1.4/media/thumb.png"
+  },
+  {
+    "id": "darkharasho.stab-watch",
+    "name": "Stab Watch",
+    "author": "darkharasho",
+    "description": "Shows who in your group has stability and aegis right now, and warns when your group loses its stability in a fight.",
+    "repo": "darkharasho/axidps-stab-watch",
+    "version": "0.1.2",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-stab-watch/v0.1.2/media/thumb.png"
+  },
+  {
+    "id": "darkharasho.tag-colours",
+    "name": "Tag Colours",
+    "author": "darkharasho",
+    "description": "Recolours, outlines or enlarges commander tags, squad markers and target markers so they are easier to tell apart.",
+    "repo": "darkharasho/axidps-tag-colours",
+    "version": "0.1.7"
+  },
+  {
+    "id": "darkharasho.tag-compass",
+    "name": "Tag Compass",
+    "author": "darkharasho",
+    "description": "A small compass that points to your commander with the distance and height, and rings over downed squad mates in the world.",
+    "repo": "darkharasho/axidps-tag-compass",
+    "version": "0.1.2",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-tag-compass/v0.1.2/media/thumb.png"
+  },
+  {
+    "id": "darkharasho.team-breakdown",
+    "name": "Team Breakdown",
+    "author": "darkharasho",
+    "description": "Shows how many players fought this fight, by squad, allies and each enemy team, and how many of each specialization.",
+    "repo": "darkharasho/axidps-team-breakdown",
+    "version": "0.1.2"
+  },
+  {
+    "id": "darkharasho.wvw-timers",
+    "name": "WvW Timers",
+    "author": "darkharasho",
+    "description": "WvW objectives under Righteous Indignation with their countdowns, and a live log of flips in your match.",
+    "repo": "darkharasho/axidps-wvw-timers",
+    "version": "0.1.1",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-wvw-timers/v0.1.1/media/thumb.png"
+  }
+]

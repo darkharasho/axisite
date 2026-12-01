@@ -18,14 +18,15 @@ jobs:
       - run: node scripts/build-releases.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: node scripts/build-plugins.mjs
       - name: Commit if the data moved
         run: |
-          if git diff --quiet -- data/releases.json; then
-            echo "no release changes"
+          if git diff --quiet -- data/releases.json data/plugins.json; then
+            echo "no release or plugin changes"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/releases.json
-          git commit -m "chore: refresh release data"
+          git add data/releases.json data/plugins.json
+          git commit -m "chore: refresh release and plugin data"
           git push
