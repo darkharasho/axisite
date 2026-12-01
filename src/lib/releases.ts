@@ -37,3 +37,23 @@ export function releaseChip(info: ReleaseInfo | undefined, now = new Date()): st
   if (!info?.tag) return undefined;
   return `${info.tag} · ${ago(info.publishedAt, now)}`;
 }
+
+type FeedApp = { id: string; data: { repo?: string; name: string; hidden: boolean } };
+export type FeedItem = { name: string; tag: string; when: string; href?: string };
+
+/** The feed announces releases, so it names the app rather than the repo. An
+ *  entry whose repo isn't in the collection still shows under its repo name —
+ *  better a row we can't prettify than a silently dropped release. Hidden apps
+ *  have no page, so their row isn't a link. */
+export function feedItems(map: ReleaseMap, apps: FeedApp[], limit = 4, now = new Date()): FeedItem[] {
+  const byRepo = new Map(apps.filter((a) => a.data.repo).map((a) => [a.data.repo!, a]));
+  return recentReleases(map, limit, now).map((release) => {
+    const app = byRepo.get(release.repo);
+    return {
+      name: app?.data.name ?? release.repo.split('/')[1],
+      tag: release.tag,
+      when: release.when,
+      href: app && !app.data.hidden ? `/apps/${app.id}` : undefined,
+    };
+  });
+}

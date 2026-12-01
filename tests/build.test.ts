@@ -54,6 +54,20 @@ const appSlugs = readdirSync(resolve(root, 'src/content/apps'))
   .filter((f) => f.endsWith('.md'))
   .map((f) => f.replace(/\.md$/, ''));
 
+describe('hero', () => {
+  it('opens with the hero: headline, AxiOM button and the releases window', () => {
+    const html = read('index.html');
+    expect(html).toContain('data-section="hero"');
+    expect(html).toContain('Tools for Guild Wars 2 players.');
+    expect(html).toContain('Get AxiOM');
+    expect(html).toContain('data-window="releases"');
+  });
+
+  it('drops the old banner', () => {
+    expect(read('index.html')).not.toContain('site-banner');
+  });
+});
+
 describe('landing page', () => {
   it('server-renders a card for every app', () => {
     const html = read('index.html');

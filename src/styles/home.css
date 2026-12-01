@@ -1,0 +1,197 @@
+/* The homepage: hero, map and shelf. Same rules as site.css — flat fills,
+ * ink outlines, hard offset blocks, no colour literal outside this :root.
+ * The sky is drawn in hard-stop bands, never a soft gradient (RULES §1). */
+
+:root {
+  --site-sky-1: #141a33;
+  --site-sky-2: #1b2045;
+  --site-sky-3: #262556;
+  --site-sky-4: #36295e;
+  --site-sky-5: #472d5f;
+  --site-glyph-1: #ff5252;
+  --site-glyph-2: #2fd38a;
+  --site-glyph-3: #4f8dff;
+  --site-glyph-4: #ff7a2f;
+  --site-glyph-5: #b06bff;
+  --site-glyph-6: #ffc53d;
+}
+
+/* -------------------------------------------------------------------- hero */
+
+.site-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  min-height: 420px;
+  margin-bottom: 28px;
+  overflow: hidden;
+  border: var(--axi-border-panel) solid var(--axi-ink-line);
+  border-radius: var(--axi-radius);
+  box-shadow: 6px 6px 0 var(--axi-ink-line);
+  background: linear-gradient(
+    to bottom,
+    var(--site-sky-1) 0 26%,
+    var(--site-sky-2) 26% 46%,
+    var(--site-sky-3) 46% 64%,
+    var(--site-sky-4) 64% 80%,
+    var(--site-sky-5) 80% 100%
+  );
+}
+
+.site-hero__stars i {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  background: var(--axi-text);
+}
+.site-hero__stars i.is-big {
+  width: 5px;
+  height: 5px;
+}
+
+.site-hero__castle {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 96px;
+  fill: var(--axi-ink-line);
+}
+
+.site-hero__copy {
+  position: relative;
+  z-index: 1;
+  align-self: center;
+  padding: 40px 36px 120px;
+}
+.site-hero__copy h1 {
+  margin: 0 0 22px;
+  font-size: clamp(34px, 5vw, 56px);
+  line-height: 1.02;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  max-width: 9ch;
+}
+
+.site-hero__windows {
+  position: relative;
+  z-index: 1;
+  min-height: 420px;
+}
+
+.site-win {
+  position: absolute;
+  background: var(--axi-surface);
+  border: var(--axi-border-control) solid var(--axi-ink-line);
+  border-radius: 8px;
+  box-shadow: 4px 4px 0 var(--axi-ink-line);
+}
+.site-win__bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--axi-text-dim);
+  background: var(--axi-surface-raised);
+  border-bottom: var(--axi-border-hairline) solid var(--axi-ink-line);
+}
+.site-win__bar i {
+  width: 8px;
+  height: 8px;
+  transform: rotate(45deg);
+  background: var(--axi-accent);
+}
+.site-win__body {
+  margin: 0;
+  padding: 10px 12px;
+}
+
+.site-win--dps { top: 32px; right: 28px; width: 250px; }
+.site-win--releases { top: 150px; left: 0; width: 320px; }
+.site-win--squad { top: 286px; right: 44px; width: 176px; }
+
+.site-dps {
+  list-style: none;
+  display: grid;
+  gap: 6px;
+}
+.site-dps li {
+  display: grid;
+  grid-template-columns: 86px 1fr;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: var(--axi-text-dim);
+}
+.site-dps b {
+  display: block;
+  height: 10px;
+  width: var(--w);
+  background: var(--ink);
+  border: 2px solid var(--axi-ink-line);
+}
+
+.site-feed {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.site-feed li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+.site-feed__name {
+  font-weight: 800;
+  color: var(--axi-text);
+}
+.site-feed__when {
+  margin-left: auto;
+  color: var(--axi-text-faint);
+  font-size: 12px;
+}
+.site-feed__empty {
+  margin: 0;
+  color: var(--axi-text-dim);
+}
+
+.site-squad {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+}
+.site-squad i {
+  aspect-ratio: 1;
+  background: var(--ink);
+  border: 2px solid var(--axi-ink-line);
+}
+
+@media (max-width: 720px) {
+  .site-hero {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+  .site-hero__copy {
+    padding: 32px 22px 12px;
+  }
+  .site-hero__windows {
+    min-height: 0;
+    padding: 0 16px 112px;
+  }
+  .site-win--dps,
+  .site-win--squad {
+    display: none;
+  }
+  .site-win--releases {
+    position: static;
+    width: auto;
+  }
+}

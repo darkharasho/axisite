@@ -1,0 +1,77 @@
+---
+import { getCollection } from 'astro:content';
+import { feedItems, loadReleases } from '../lib/releases';
+
+const apps = await getCollection('apps');
+const feed = feedItems(loadReleases(), apps, 4);
+
+// Decorative only: what an AxiDPS window looks like mid-fight.
+const dps = [
+  { name: 'Willbender', ink: 'var(--axi-danger)', pct: 100 },
+  { name: 'Scourge', ink: 'var(--axi-accent)', pct: 84 },
+  { name: 'Firebrand', ink: 'var(--axi-warn)', pct: 71 },
+  { name: 'Spellbreaker', ink: 'var(--axi-ok)', pct: 58 },
+  { name: 'Tempest', ink: 'var(--axi-text-dim)', pct: 40 },
+];
+const stars = [
+  [6, 14], [14, 40], [22, 8], [31, 28], [38, 52], [47, 12], [55, 36],
+  [63, 6], [71, 24], [79, 46], [86, 16], [93, 34], [97, 6], [3, 58],
+];
+---
+<section class="site-hero" data-section="hero">
+  <div class="site-hero__stars" aria-hidden="true">
+    {stars.map(([x, y], i) => <i style={`left:${x}%;top:${y}%`} class={i % 3 === 0 ? 'is-big' : undefined}></i>)}
+  </div>
+  <svg class="site-hero__castle" viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 110V78h60v-8h12v8h14v-8h12v8h40V52h-6V40h8v6h8v-6h8v6h8v-6h8v12h-6v26h120V30h-8V16h10v8h10v-8h10v8h10v-8h10v14h-8v48h30V60h10V44l14-18 14 18v16h10v18h150V50h-6V38h8v6h8v-6h8v6h8v-6h8v12h-6v28h170V64h12v-8h12v8h12v-8h12v8h12v14h110V46h-8V34h10v6h10v-6h10v6h10v-6h10v12h-8v32h150v32z" />
+  </svg>
+
+  <div class="site-hero__copy">
+    <h1>Tools for Guild Wars 2 players.</h1>
+    <a class="axi-btn axi-btn--primary" href="/apps/axiom/">Get AxiOM</a>
+  </div>
+
+  <div class="site-hero__windows">
+    <div class="site-win site-win--dps" aria-hidden="true">
+      <div class="site-win__bar"><i></i>DPS</div>
+      <ol class="site-win__body site-dps">
+        {dps.map((row) => (
+          <li>
+            <span>{row.name}</span>
+            <b style={`--w:${row.pct}%;--ink:${row.ink}`}></b>
+          </li>
+        ))}
+      </ol>
+    </div>
+
+    <div class="site-win site-win--releases" data-window="releases">
+      <div class="site-win__bar"><i></i>Releases</div>
+      <div class="site-win__body">
+        {feed.length > 0
+          ? (
+            <ol class="site-feed">
+              {feed.map((item) => (
+                <li>
+                  {item.href
+                    ? <a class="site-feed__name" href={item.href}>{item.name}</a>
+                    : <span class="site-feed__name">{item.name}</span>}
+                  <span class="axi-chip axi-chip--meta">{item.tag}</span>
+                  <span class="site-feed__when">{item.when}</span>
+                </li>
+              ))}
+            </ol>
+          )
+          : <p class="site-feed__empty">No releases yet.</p>}
+      </div>
+    </div>
+
+    <div class="site-win site-win--squad" aria-hidden="true">
+      <div class="site-win__bar"><i></i>Squad</div>
+      <div class="site-win__body site-squad">
+        {['var(--axi-accent)', 'var(--axi-ok)', 'var(--axi-ok)', 'var(--axi-warn)', 'var(--axi-danger)',
+          'var(--axi-ok)', 'var(--axi-accent)', 'var(--axi-text-dim)', 'var(--axi-ok)', 'var(--axi-warn)']
+          .map((ink) => <i style={`--ink:${ink}`}></i>)}
+      </div>
+    </div>
+  </div>
+</section>

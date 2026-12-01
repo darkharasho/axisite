@@ -121,3 +121,28 @@ describe('recentReleases', () => {
     expect(recentReleases({}, 4, now)).toEqual([]);
   });
 });
+
+describe('feedItems', () => {
+  const now = new Date('2026-11-30T00:00:00Z');
+  const app = (id: string, repo: string, hidden = false) => ({ id, data: { name: id.toUpperCase(), repo, hidden } });
+
+  it('is empty when there are no releases', async () => {
+    const { feedItems } = await import('../src/lib/releases');
+    expect(feedItems({}, [], 4, now)).toEqual([]);
+  });
+
+  it('names the app, links visible apps only, and falls back to the repo name', async () => {
+    const { feedItems } = await import('../src/lib/releases');
+    const map = {
+      'darkharasho/axidps': { tag: 'v1.0.17', publishedAt: '2026-11-29T00:00:00Z', downloads: 1 },
+      'darkharasho/secret': { tag: 'v0.1', publishedAt: '2026-11-28T00:00:00Z', downloads: 1 },
+      'darkharasho/orphan': { tag: 'v2', publishedAt: '2026-11-27T00:00:00Z', downloads: 1 },
+    };
+    const items = feedItems(map, [app('axidps', 'darkharasho/axidps'), app('secret', 'darkharasho/secret', true)], 4, now);
+    expect(items).toEqual([
+      { name: 'AXIDPS', tag: 'v1.0.17', when: 'yesterday', href: '/apps/axidps' },
+      { name: 'SECRET', tag: 'v0.1', when: '2d ago', href: undefined },
+      { name: 'orphan', tag: 'v2', when: '3d ago', href: undefined },
+    ]);
+  });
+});

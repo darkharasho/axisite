@@ -16,126 +16,6 @@
   margin-left: 18px;
 }
 
-/* ------------------------------------------------------------------ banner */
-
-/* The suite's one loud moment: a knockout accent panel. Flat fill, near-black
- * ink, outlined and blocked like any other raised thing. */
-.site-top {
-  display: grid;
-  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-  gap: var(--axi-gutter);
-  margin-top: 30px;
-  align-items: stretch;
-}
-
-.site-banner {
-  --axi-panel-pad: 30px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 14px;
-  background: var(--axi-accent);
-  color: var(--axi-accent-ink);
-}
-
-.site-banner h1 {
-  margin: 0;
-  max-width: 16ch;
-  font: var(--axi-t-display);
-  letter-spacing: var(--axi-ls-display);
-}
-
-.site-banner p {
-  margin: 0;
-  max-width: 46ch;
-  font: var(--axi-t-body);
-}
-
-/* Rule 7's family motif, used as the banner's only ornament. The filled half
- * reads as a progress mark rather than a random flourish. */
-.site-banner__marks {
-  display: flex;
-  gap: 9px;
-}
-
-.site-banner__marks i {
-  width: 15px;
-  height: 15px;
-  transform: rotate(45deg);
-  border: var(--axi-border-control) solid var(--axi-ink-line);
-}
-
-.site-banner__marks i:nth-child(-n + 3) {
-  background: var(--axi-ink-line);
-}
-
-/* --------------------------------------------------------- release feed */
-
-.site-feed {
-  --axi-panel-pad: 0;
-  display: flex;
-  flex-direction: column;
-}
-
-.site-feed__head {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  padding: 14px 18px;
-  border-bottom: var(--axi-border-control) solid var(--axi-rule);
-  font: var(--axi-t-label);
-  letter-spacing: var(--axi-ls-label);
-  text-transform: uppercase;
-  color: var(--axi-text-dim);
-}
-
-.site-feed ol {
-  flex: 1;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.site-feed li {
-  display: grid;
-  grid-template-columns: auto 1fr auto;
-  align-items: center;
-  gap: 4px 11px;
-  padding: 12px 18px;
-  border-top: var(--axi-border-control) solid var(--axi-rule);
-}
-
-.site-feed li:first-child {
-  border-top: 0;
-}
-
-.site-feed .axi-chip {
-  justify-self: end;
-}
-
-.site-feed__name {
-  font: 800 13.5px/1.2 var(--axi-sans);
-  color: var(--axi-text);
-  text-decoration: none;
-}
-
-.site-feed__name:hover {
-  color: var(--axi-accent);
-}
-
-.site-feed__when {
-  grid-column: 2 / -1;
-  font: var(--axi-t-micro);
-  letter-spacing: var(--axi-ls-micro);
-  color: var(--axi-text-faint);
-}
-
-.site-feed__empty {
-  padding: 16px 18px;
-  font: var(--axi-t-small);
-  color: var(--axi-text-faint);
-}
-
 /* ----------------------------------------------------------------- filters */
 
 .site-filters {
@@ -427,7 +307,6 @@
 /* ------------------------------------------------------------ narrow view */
 
 @media (max-width: 900px) {
-  .site-top,
   .site-app {
     grid-template-columns: 1fr;
   }
