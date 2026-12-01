@@ -141,3 +141,26 @@ describe('app aliases', () => {
     expect(dangling, 'alias redirects to a hidden app').toEqual([]);
   });
 });
+
+describe('editorial copy', () => {
+  const pagesDir = resolve(root, 'src/content/pages');
+  const pages = readdirSync(pagesDir)
+    .filter((f) => f.endsWith('.md'))
+    .map((f) => ({ slug: f.replace(/\.md$/, ''), ...matter(readFileSync(resolve(pagesDir, f), 'utf8')) }));
+  const banned = ['seamless', 'powerful', 'built for', "whether you're", 'the practical path'];
+
+  it.each(pages)('$slug is short', (page) => {
+    expect(page.content.trim().length).toBeLessThanOrEqual(1200);
+  });
+
+  it.each(pages)('$slug avoids the filler phrases', (page) => {
+    const text = page.content.toLowerCase();
+    for (const phrase of banned) expect(text, phrase).not.toContain(phrase);
+  });
+
+  it('getting started points at AxiOM and AxiDPS', () => {
+    const page = pages.find((p) => p.slug === 'getting-started')!;
+    expect(page.content).toContain('/apps/axiom/');
+    expect(page.content).toContain('/apps/axidps/');
+  });
+});
