@@ -168,6 +168,14 @@ describe('shelf', () => {
     }
   });
 
+  // A hovered tile is transformed, which gives it its own stacking context; its
+  // tooltip can only rise above the next row if the tile itself does.
+  it('lifts a hovered or focused tile above its neighbours so its tooltip shows', () => {
+    const css = readFileSync(resolve(root, 'src/styles/tiles.css'), 'utf8');
+    const rule = css.match(/\.site-tile:hover,\s*\.site-tile:focus-visible\s*\{([^}]*)\}/)?.[1] ?? '';
+    expect(Number(rule.match(/z-index:\s*(\d+)/)?.[1] ?? 0)).toBeGreaterThan(0);
+  });
+
   it('uses colour literals only in each stylesheet\'s first :root block', () => {
     for (const file of ['site.css', 'home.css', 'tiles.css']) {
       const css = readFileSync(resolve(root, 'src/styles', file), 'utf8');
