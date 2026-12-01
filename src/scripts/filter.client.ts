@@ -1,10 +1,12 @@
-import { CATEGORIES, CATEGORY_META } from '../lib/categories';
 import { matches } from '../lib/filter';
 
+// Only the shelf is filtered. The hero and the map stay put whatever is typed.
 const mount = document.querySelector<HTMLElement>('[data-filter-mount]');
-if (mount) {
-  const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-slug]'));
-  const sections = Array.from(document.querySelectorAll<HTMLElement>('[data-section]'));
+const shelf = document.querySelector<HTMLElement>('[data-shelf]');
+if (mount && shelf) {
+  const tiles = Array.from(shelf.querySelectorAll<HTMLElement>('[data-slug]'));
+  const sections = Array.from(shelf.querySelectorAll<HTMLElement>('[data-section]'));
+  const empty = shelf.querySelector<HTMLElement>('[data-filter-empty]');
   let active: string | null = null;
 
   mount.innerHTML = `
@@ -14,48 +16,43 @@ if (mount) {
         <label class="axi-sr-only" for="app-search">Search apps</label>
         <input class="axi-input" id="app-search" type="search" placeholder="Search the suite&hellip;" />
       </div>
-      <div class="axi-row" style="--axi-row-gap: 6px" data-pills role="group" aria-label="Filter by category"></div>
+      <div class="axi-row" style="--axi-row-gap: 6px" data-pills role="group" aria-label="Filter by group"></div>
       <p class="axi-card__kind" style="margin: 0 0 0 auto" data-filter-status aria-live="polite"></p>
-    </div>
-    <p class="axi-notice site-filter-empty" data-filter-empty hidden>Nothing matches that.</p>`;
+    </div>`;
 
   const input = mount.querySelector<HTMLInputElement>('#app-search')!;
   const pills = mount.querySelector<HTMLElement>('[data-pills]')!;
   const status = mount.querySelector<HTMLElement>('[data-filter-status]')!;
-  const empty = mount.querySelector<HTMLElement>('[data-filter-empty]')!;
 
-  for (const category of CATEGORIES) {
+  // Pills mirror the groups actually on the page, plugins and reference included.
+  for (const section of sections) {
     const pill = document.createElement('button');
     pill.type = 'button';
     pill.className = 'axi-pill';
-    pill.textContent = CATEGORY_META[category].label;
-    pill.dataset.category = category;
+    pill.textContent = section.dataset.label ?? section.dataset.section ?? '';
+    pill.dataset.category = section.dataset.section;
     pill.setAttribute('aria-pressed', 'false');
     pills.append(pill);
   }
 
   function apply() {
-    const query = input.value;
-    let visibleCount = 0;
-    for (const card of cards) {
+    let shown = 0;
+    for (const tile of tiles) {
       const hit = matches(
-        { search: card.dataset.search ?? '', category: card.dataset.category ?? '' },
-        query,
+        { search: tile.dataset.search ?? '', category: tile.dataset.category ?? '' },
+        input.value,
         active,
       );
-      card.toggleAttribute('data-filter-hidden', !hit);
-      if (hit) visibleCount += 1;
+      tile.toggleAttribute('data-filter-hidden', !hit);
+      if (hit) shown += 1;
     }
-    // A section with nothing left in it is noise, so it goes too.
+    // A group with nothing left in it is noise, so it goes too.
     for (const section of sections) {
-      const visible = section.querySelectorAll('[data-slug]:not([data-filter-hidden])').length;
-      section.toggleAttribute('data-filter-hidden', visible === 0);
+      const left = section.querySelectorAll('[data-slug]:not([data-filter-hidden])').length;
+      section.toggleAttribute('data-filter-hidden', left === 0);
     }
-    empty.hidden = visibleCount !== 0;
-    status.textContent =
-      visibleCount === 0
-        ? 'Nothing matches that'
-        : `${visibleCount} of ${cards.length} shown`;
+    if (empty) empty.hidden = shown !== 0;
+    status.textContent = shown === 0 ? 'Nothing matches that' : `${shown} of ${tiles.length} shown`;
   }
 
   input.addEventListener('input', apply);

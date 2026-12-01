@@ -1,0 +1,38 @@
+---
+interface Props {
+  slug: string;
+  name: string;
+  href: string;
+  category: string;
+  tagline: string;
+  /** An app icon (square) — or, with `wide`, a plugin thumbnail. */
+  image?: string;
+  glyphText: string;
+  glyphColor: string;
+  beta?: boolean;
+  author?: string;
+  wide?: boolean;
+}
+const { slug, name, href, category, tagline, image, glyphText, glyphColor, beta, author, wide } = Astro.props;
+const external = href.startsWith('http');
+const search = `${name} ${tagline} ${author ?? ''}`.toLowerCase();
+---
+<a
+  class:list={['site-tile', wide && 'site-tile--wide']}
+  href={href}
+  title={tagline}
+  data-slug={slug}
+  data-category={category}
+  data-search={search}
+  {...(external ? { rel: 'noopener' } : {})}
+>
+  {image
+    ? <img class="site-tile__img" src={image} alt="" loading="lazy" />
+    : <span class="site-tile__glyph" style={`background:${glyphColor}`} aria-hidden="true">{glyphText}</span>}
+  <span class="site-tile__name">
+    {name}
+    {beta && <i class="site-tile__beta" title="Beta" aria-label="beta"></i>}
+  </span>
+  {author && <span class="site-tile__author">by {author}</span>}
+  <span class="site-tile__tip" aria-hidden="true">{tagline}</span>
+</a>

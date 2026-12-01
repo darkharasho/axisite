@@ -38,41 +38,6 @@
   display: none;
 }
 
-/* ---------------------------------------------------------------- sections */
-
-.site-section + .site-section {
-  margin-top: 44px;
-}
-
-.site-section__head {
-  display: flex;
-  align-items: center;
-  gap: 13px;
-  flex-wrap: wrap;
-  margin-bottom: 16px;
-}
-
-.site-section__head h2 {
-  margin: 0;
-  font: var(--axi-t-h2);
-  letter-spacing: var(--axi-ls-h2);
-}
-
-.site-section__mark {
-  width: 17px;
-  height: 17px;
-  flex: none;
-  transform: rotate(45deg);
-  background: var(--axi-accent);
-  border: var(--axi-border-control) solid var(--axi-ink-line);
-}
-
-.site-section__blurb {
-  margin: 0 0 0 auto;
-  font: var(--axi-t-small);
-  color: var(--axi-text-faint);
-}
-
 /* ------------------------------------------------------------------- cards */
 
 /* The sigil, scaled up and bled off the corner — rule 7. Drawn in a neutral

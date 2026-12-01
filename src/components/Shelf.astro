@@ -1,0 +1,62 @@
+---
+import { getCollection } from 'astro:content';
+import Tile from './Tile.astro';
+import { glyph, glyphColor, groupByLane } from '../lib/lanes';
+import { loadPlugins } from '../lib/plugins';
+
+const apps = await getCollection('apps');
+const plugins = loadPlugins();
+
+type Item = Parameters<typeof Tile>[0];
+type Group = { key: string; label: string; wide?: boolean; items: Item[] };
+
+const groups: Group[] = groupByLane(apps).map((g) => ({
+  key: g.key,
+  label: g.label,
+  items: g.items.map((app) => ({
+    slug: app.id,
+    name: app.data.name,
+    href: `/apps/${app.id}/`,
+    category: g.key,
+    tagline: app.data.tagline,
+    image: app.data.icon ? `/icons/${app.data.icon}` : undefined,
+    glyphText: glyph(app.data.name),
+    glyphColor: glyphColor(app.id, app.data.color),
+    beta: app.data.status === 'beta',
+  })),
+}));
+
+if (plugins.length > 0) {
+  const pluginGroup: Group = {
+    key: 'plugins',
+    label: 'AxiDPS plugins',
+    wide: true,
+    items: plugins.map((p) => ({
+      slug: p.id,
+      name: p.name,
+      href: `https://github.com/${p.repo}`,
+      category: 'plugins',
+      tagline: p.description,
+      image: p.thumbnail,
+      glyphText: glyph(p.name),
+      glyphColor: glyphColor(p.id),
+      author: p.author && p.author !== 'darkharasho' ? p.author : undefined,
+      wide: true,
+    })),
+  };
+  const at = groups.findIndex((g) => g.key === 'in-game');
+  groups.splice(at === -1 ? groups.length : at + 1, 0, pluginGroup);
+}
+---
+<div class="site-filters" data-filter-mount></div>
+<div class="site-shelf" data-shelf>
+  {groups.map((g) => (
+    <section class="site-shelf__group" data-section={g.key} data-label={g.label} id={g.key === 'plugins' ? 'plugins' : undefined}>
+      <h2 class="site-shelf__label">{g.label}</h2>
+      <div class:list={['site-shelf__grid', g.wide && 'site-shelf__grid--wide']}>
+        {g.items.map((item) => <Tile {...item} />)}
+      </div>
+    </section>
+  ))}
+  <p class="axi-notice site-filter-empty" data-filter-empty hidden>Nothing matches that.</p>
+</div>

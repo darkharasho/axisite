@@ -105,34 +105,76 @@ describe('suite map', () => {
   });
 });
 
-describe('landing page', () => {
-  it('server-renders a card for every app', () => {
+const plugins = JSON.parse(readFileSync(resolve(root, 'data/plugins.json'), 'utf8')) as {
+  id: string; name: string; thumbnail?: string;
+}[];
+
+describe('shelf', () => {
+  const visible = appSlugs.filter(
+    (slug) => !/^hidden:\s*true\s*$/m.test(readFileSync(resolve(root, 'src/content/apps', `${slug}.md`), 'utf8')),
+  );
+  const hidden = appSlugs.filter((slug) => !visible.includes(slug));
+
+  it('server-renders one tile per visible app and one per plugin', () => {
     const html = read('index.html');
-    const cards = html.match(/data-slug="/g) ?? [];
-    expect(cards.length).toBe(appSlugs.length);
+    expect((html.match(/data-slug="/g) ?? []).length).toBe(visible.length + plugins.length);
   });
 
-  it('gives every card the attributes the filter script reads', () => {
+  it('gives every tile the attributes the filter script reads', () => {
     const html = read('index.html');
-    expect((html.match(/data-category="/g) ?? []).length).toBe(appSlugs.length);
-    expect((html.match(/data-search="/g) ?? []).length).toBe(appSlugs.length);
+    const tiles = (html.match(/data-slug="/g) ?? []).length;
+    expect((html.match(/data-category="/g) ?? []).length).toBe(tiles);
+    expect((html.match(/data-search="/g) ?? []).length).toBe(tiles);
   });
 
-  it('strips stable and beta cards but not work-in-progress ones', () => {
+  it('never shows a hidden app', () => {
     const html = read('index.html');
-    expect(html).toContain('--axi-card-strip: var(--axi-ok)');
-    expect(html).toContain('--axi-card-strip: var(--axi-warn)');
+    for (const slug of hidden) expect(html).not.toContain(`data-slug="${slug}"`);
   });
 
-  it('uses no colour literal outside the accent', () => {
-    const css = readFileSync(resolve(root, 'src/styles/site.css'), 'utf8');
-    const hexes = css.match(/#[0-9a-fA-F]{3,8}\b/g) ?? [];
-    expect(hexes).toEqual(['#b06bff']);
+  it('puts the plugins right after the in-game apps and the reference sites last', () => {
+    const html = read('index.html');
+    const sections = Array.from(html.matchAll(/data-section="([^"]+)"/g)).map((m) => m[1]);
+    const shelf = sections.slice(sections.indexOf('suite'));
+    expect(shelf[0]).toBe('suite');
+    expect(shelf[shelf.indexOf('in-game') + 1]).toBe('plugins');
+    expect(shelf.at(-1)).toBe('reference');
   });
 
-  it('puts the featured apps first', () => {
+  it('keeps the hero and the map outside the shelf the filter works on', () => {
     const html = read('index.html');
-    expect(html.indexOf('data-section="featured"')).toBeLessThan(html.indexOf('data-section="combat-logs"'));
+    const shelfAt = html.indexOf('data-shelf');
+    expect(shelfAt).toBeGreaterThan(html.indexOf('data-section="map"'));
+    expect(readFileSync(resolve(root, 'src/scripts/filter.client.ts'), 'utf8')).toContain('[data-shelf]');
+  });
+
+  it('marks beta apps', () => {
+    expect(read('index.html')).toContain('site-tile__beta');
+  });
+
+  it('never renders an image without a source', () => {
+    const html = read('index.html');
+    expect(html).not.toMatch(/<img(?![^>]*\ssrc="[^"]+")[^>]*>/);
+  });
+
+  it('draws a letter for every plugin without a thumbnail', () => {
+    const html = read('index.html');
+    const bare = plugins.filter((p) => !p.thumbnail);
+    expect(bare.length).toBeGreaterThan(0);
+    for (const p of bare) {
+      const at = html.indexOf(`data-slug="${p.id}"`);
+      const tile = html.slice(at, html.indexOf('</a>', at));
+      expect(tile, p.id).toContain('site-tile__glyph');
+    }
+  });
+
+  it('uses colour literals only in each stylesheet\'s first :root block', () => {
+    for (const file of ['site.css', 'home.css']) {
+      const css = readFileSync(resolve(root, 'src/styles', file), 'utf8');
+      const rootBlock = css.match(/:root\s*\{[^}]*\}/)?.[0] ?? '';
+      const rest = css.replace(rootBlock, '');
+      expect(rest.match(/#[0-9a-fA-F]{3,8}\b/g) ?? [], file).toEqual([]);
+    }
   });
 });
 
