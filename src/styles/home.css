@@ -332,3 +332,15 @@
   text-transform: uppercase;
   color: var(--axi-text-dim);
 }
+
+/* The search bar pins to the top on wide screens; on a phone it would cover a
+ * third of the view, so it scrolls with the page there. */
+@media (max-width: 720px) {
+  .site-filters {
+    position: static;
+  }
+}
+
+.site-shelf__group {
+  scroll-margin-top: 140px;
+}
