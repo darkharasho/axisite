@@ -38,6 +38,10 @@
   );
 }
 
+.site-hero__stars {
+  position: absolute;
+  inset: 0;
+}
 .site-hero__stars i {
   position: absolute;
   width: 3px;

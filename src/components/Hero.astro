@@ -13,6 +13,20 @@ const dps = [
   { name: 'Spellbreaker', ink: 'var(--axi-ok)', pct: 58 },
   { name: 'Tempest', ink: 'var(--axi-text-dim)', pct: 40 },
 ];
+// A flat skyline: a low wall with crenellated towers at fixed spots.
+function skyline(): string {
+  const W = 1200, H = 110, wall = 78;
+  const towers = [[70, 40, 30], [250, 60, 18], [420, 34, 46], [560, 30, 64], [760, 50, 28], [930, 44, 40], [1110, 52, 22]];
+  let d = `M0 ${H}V${wall}`;
+  for (const [x, w, top] of towers) {
+    d += `H${x}V${top}`;
+    const step = w / 5;
+    for (let i = 0; i < 5; i++) d += i % 2 === 0 ? `h${step}` : `v-8h${step}v8`;
+    d += `V${wall}`;
+  }
+  return `${d}H${W}V${H}Z`;
+}
+const castle = skyline();
 const stars = [
   [6, 14], [14, 40], [22, 8], [31, 28], [38, 52], [47, 12], [55, 36],
   [63, 6], [71, 24], [79, 46], [86, 16], [93, 34], [97, 6], [3, 58],
@@ -23,7 +37,7 @@ const stars = [
     {stars.map(([x, y], i) => <i style={`left:${x}%;top:${y}%`} class={i % 3 === 0 ? 'is-big' : undefined}></i>)}
   </div>
   <svg class="site-hero__castle" viewBox="0 0 1200 110" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 110V78h60v-8h12v8h14v-8h12v8h40V52h-6V40h8v6h8v-6h8v6h8v-6h8v12h-6v26h120V30h-8V16h10v8h10v-8h10v8h10v-8h10v14h-8v48h30V60h10V44l14-18 14 18v16h10v18h150V50h-6V38h8v6h8v-6h8v6h8v-6h8v12h-6v28h170V64h12v-8h12v8h12v-8h12v8h12v14h110V46h-8V34h10v6h10v-6h10v6h10v-6h10v12h-8v32h150v32z" />
+    <path d={castle} />
   </svg>
 
   <div class="site-hero__copy">
