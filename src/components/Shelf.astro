@@ -53,7 +53,7 @@ if (plugins.length > 0) {
   {groups.map((g) => (
     <section class="site-shelf__group" data-section={g.key} data-label={g.label} id={g.key === 'plugins' ? 'plugins' : undefined}>
       <h2 class="site-shelf__label">{g.label}</h2>
-      <div class:list={['site-shelf__grid', g.wide && 'site-shelf__grid--wide']}>
+      <div class:list={['site-tiles', g.wide && 'site-tiles--wide']}>
         {g.items.map((item) => <Tile {...item} />)}
       </div>
     </section>

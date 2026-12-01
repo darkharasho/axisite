@@ -169,7 +169,7 @@ describe('shelf', () => {
   });
 
   it('uses colour literals only in each stylesheet\'s first :root block', () => {
-    for (const file of ['site.css', 'home.css']) {
+    for (const file of ['site.css', 'home.css', 'tiles.css']) {
       const css = readFileSync(resolve(root, 'src/styles', file), 'utf8');
       const rootBlock = css.match(/:root\s*\{[^}]*\}/)?.[0] ?? '';
       const rest = css.replace(rootBlock, '');
@@ -190,6 +190,18 @@ describe('app detail pages', () => {
     expect(html).toContain('https://darkharasho.github.io/axi-design/v1/axi.css');
     expect(html).toContain('href="/"');
     expect(html).toContain('axi-prose');
+  });
+});
+
+describe('AxiDPS plugins strip', () => {
+  it('lists every plugin on the AxiDPS page', () => {
+    const html = read('apps/axidps/index.html');
+    expect(html).toContain('data-section="plugins"');
+    for (const p of plugins) expect(html).toContain(p.name);
+  });
+
+  it('appears on no other app page', () => {
+    expect(read('apps/axiom/index.html')).not.toContain('data-section="plugins"');
   });
 });
 

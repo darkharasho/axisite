@@ -4,6 +4,9 @@ import Base from '../../layouts/Base.astro';
 import AppCard from '../../components/AppCard.astro';
 import { CATEGORY_META, chipClass, platformLabel, STATUS_LABEL } from '../../lib/categories';
 import { loadReleases } from '../../lib/releases';
+import Tile from '../../components/Tile.astro';
+import { glyph as glyphFor, glyphColor } from '../../lib/lanes';
+import { loadPlugins } from '../../lib/plugins';
 
 export async function getStaticPaths() {
   const apps = await getCollection('apps');
@@ -25,6 +28,8 @@ export async function getStaticPaths() {
 const { entry, siblings } = Astro.props;
 const app = entry.data;
 const { Content } = await render(entry);
+// Only AxiDPS has plugins; its page shows them as the shelf does.
+const plugins = entry.id === 'axidps' ? loadPlugins() : [];
 
 const release = app.repo ? loadReleases()[app.repo] : undefined;
 const repoUrl = app.repo ? `https://github.com/${app.repo}` : undefined;
@@ -82,6 +87,28 @@ const released = release?.publishedAt
       </div>
     </aside>
   </div>
+
+  {plugins.length > 0 && (
+    <section class="site-related" data-section="plugins">
+      <h2>Plugins</h2>
+      <div class="site-tiles site-tiles--wide">
+        {plugins.map((p) => (
+          <Tile
+            slug={p.id}
+            name={p.name}
+            href={`https://github.com/${p.repo}`}
+            category="plugins"
+            tagline={p.description}
+            image={p.thumbnail}
+            glyphText={glyphFor(p.name)}
+            glyphColor={glyphColor(p.id)}
+            author={p.author && p.author !== 'darkharasho' ? p.author : undefined}
+            wide
+          />
+        ))}
+      </div>
+    </section>
+  )}
 
   {siblings.length > 0 && (
     <section class="site-related">
