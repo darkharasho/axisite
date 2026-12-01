@@ -26,6 +26,19 @@ describe('appSchema', () => {
     expect(() => appSchema.parse({ ...valid, repo: 'axipulse' })).toThrow();
   });
 
+  it('rejects an unknown lane', () => {
+    expect(() => appSchema.parse({ ...valid, lane: 'nowhere' })).toThrow();
+  });
+
+  it('accepts a known lane', () => {
+    expect(appSchema.parse({ ...valid, lane: 'in-game' }).lane).toBe('in-game');
+  });
+
+  it('rejects a glyph colour that is not a six-digit hex', () => {
+    expect(() => appSchema.parse({ ...valid, color: 'red' })).toThrow();
+    expect(appSchema.parse({ ...valid, color: '#A1b2C3' }).color).toBe('#A1b2C3');
+  });
+
   it('rejects an unknown platform', () => {
     expect(() => appSchema.parse({ ...valid, platforms: ['android'] })).toThrow();
   });

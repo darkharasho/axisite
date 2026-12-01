@@ -14,8 +14,8 @@ const entries = files.map((f) => ({
 }));
 
 describe('app entries', () => {
-  it('the suite inventory is 17 properties (bump this deliberately when adding one)', () => {
-    expect(files.length).toBe(17);
+  it('the suite inventory is 18 properties (bump this deliberately when adding one)', () => {
+    expect(files.length).toBe(18);
   });
 
   it.each(entries)('$slug validates against the schema', (entry) => {
@@ -47,8 +47,17 @@ describe('app entries', () => {
     }
   });
 
-  it('features exactly three apps', () => {
-    expect(entries.filter((e) => e.data.featured === true).length).toBe(3);
+  it('features exactly one app, AxiDPS', () => {
+    expect(entries.filter((e) => e.data.featured === true).map((e) => e.slug)).toEqual(['axidps']);
+  });
+
+  it('gives every visible app a lane, except the reference sites', () => {
+    const reference = ['arcdps-wiki', 'axi-design', 'gw2-addon-risk-guide'];
+    for (const e of entries) {
+      if (e.data.hidden) continue;
+      if (reference.includes(e.slug)) expect(e.data.lane, e.slug).toBeUndefined();
+      else expect(e.data.lane, `${e.slug} has no lane`).toBeTruthy();
+    }
   });
 
   it('excludes OSRS projects', () => {

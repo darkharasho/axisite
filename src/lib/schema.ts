@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { CATEGORIES, STATUSES } from './categories';
+import { LANES } from './lanes';
 
 export const PLATFORMS = ['windows', 'linux', 'mac', 'web', 'discord'] as const;
 
@@ -12,6 +13,8 @@ export const appSchema = z.object({
   site: z.string().url().optional(),
   platforms: z.array(z.enum(PLATFORMS)).optional(),
   icon: z.string().regex(/^[\w.-]+\.(png|svg|webp)$/, 'icon must be a bare filename in public/icons').optional(),
+  lane: z.enum(LANES).optional(),
+  color: z.string().regex(/^#[0-9a-f]{6}$/i, 'color must be a six-digit hex').optional(),
   featured: z.boolean().default(false),
   hidden: z.boolean().default(false),
   aliases: z.array(z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'alias must be a url slug')).optional(),
