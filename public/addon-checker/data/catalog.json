@@ -17,13 +17,13 @@
       "min": 70
     }
   ],
-  "generated_at": "2026-11-30T15:31:22.889Z",
+  "generated_at": "2026-12-02T10:02:53.515Z",
   "scorer_fingerprint": "829933f8e4bc64d4",
   "stats": {
-    "discovered": 713,
-    "reused": 555,
-    "enriched": 150,
-    "deferred": 8,
+    "discovered": 707,
+    "reused": 619,
+    "enriched": 88,
+    "deferred": 0,
     "failures": 0
   },
   "repos": [
@@ -312,7 +312,7 @@
       "language": "C++",
       "stars": 1,
       "archived": false,
-      "pushed_at": "2026-11-25T15:36:48Z",
+      "pushed_at": "2026-12-01T07:26:16Z",
       "license": "MIT",
       "points": 75,
       "band": "high",
@@ -833,7 +833,7 @@
           "policy": "support-own-risk",
           "explain": "No pushes in over two years.",
           "evidence": [
-            "last push 55 months ago"
+            "last push 56 months ago"
           ]
         },
         {
@@ -1121,6 +1121,55 @@
           "explain": "Loads code into the game process, typically via a proxy DLL or graphics hook.",
           "evidence": [
             "matched \"D3D11\""
+          ]
+        },
+        {
+          "id": "no_license",
+          "label": "No license",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "No declared license, so redistribution and auditing terms are unclear.",
+          "evidence": [
+            "no license detected by GitHub"
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "0 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": null
+    },
+    {
+      "full_name": "Cheats-Panel-Guild-Wars-2/.github",
+      "name": ".github",
+      "owner": "Cheats-Panel-Guild-Wars-2",
+      "html_url": "https://github.com/Cheats-Panel-Guild-Wars-2/.github",
+      "description": "Guild Wars 2 Cheats is a Windows utility combining boss timer, quest tracker, resource node esp, loot esp, animal esp, aim assist, weapon esp, build overlay and config panel with rebindable hotkeys across Queensdale, Wayfarer Foothills and Divinitys Reach. The panel includes per-mode profiles and a local JSON config file.",
+      "topics": [],
+      "language": null,
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-01T21:02:07Z",
+      "license": null,
+      "points": 55,
+      "band": "elevated",
+      "signals": [
+        {
+          "id": "cheat",
+          "label": "Cheating or exploit tooling",
+          "weight": 45,
+          "policy": "ua-modify-client",
+          "explain": "Presents itself as a cheat, trainer, or exploit — the category ArenaNet bans outright.",
+          "evidence": [
+            "matched \"ESP\""
           ]
         },
         {
@@ -1938,7 +1987,7 @@
       "language": null,
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-30T11:08:43Z",
+      "pushed_at": "2026-11-30T21:12:02Z",
       "license": null,
       "points": 55,
       "band": "elevated",
@@ -2274,58 +2323,6 @@
       "assessment": null
     },
     {
-      "full_name": "junipereaves65/guild-wars-2-mod-menu",
-      "name": "guild-wars-2-mod-menu",
-      "owner": "junipereaves65",
-      "html_url": "https://github.com/junipereaves65/guild-wars-2-mod-menu",
-      "description": "Guild Wars 2 — Standalone 64-bit Windows trainer, memory hotkey manager, and save editor utility for Steam & Epic (v3.7.2).",
-      "topics": [
-        "guild",
-        "guild-cheat",
-        "guild-trainer",
-        "guild-wars",
-        "guild-wars-2",
-        "guild-wars-2-cheat",
-        "guild-wars-2-mod-menu",
-        "guild-wars-2-mods",
-        "guild-wars-2-trainer",
-        "guild-wars-cheat",
-        "guild-wars-mod-menu",
-        "guild-wars-trainer"
-      ],
-      "language": "C++",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-11-29T23:50:42Z",
-      "license": "MIT",
-      "points": 50,
-      "band": "elevated",
-      "signals": [
-        {
-          "id": "cheat",
-          "label": "Cheating or exploit tooling",
-          "weight": 45,
-          "policy": "ua-modify-client",
-          "explain": "Presents itself as a cheat, trainer, or exploit — the category ArenaNet bans outright.",
-          "evidence": [
-            "matched \"Unlimited Health\""
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "0 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
       "full_name": "maael/dessa",
       "name": "dessa",
       "owner": "maael",
@@ -2477,7 +2474,7 @@
         "nexus"
       ],
       "language": "C++",
-      "stars": 3,
+      "stars": 2,
       "archived": true,
       "pushed_at": "2025-09-28T13:52:57Z",
       "license": "MIT",
@@ -2531,7 +2528,7 @@
           "policy": "support-own-risk",
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
-            "3 stars"
+            "2 stars"
           ]
         }
       ],
@@ -2611,213 +2608,6 @@
       "assessment": null
     },
     {
-      "full_name": "Todd0042/gw2-mapcompletion",
-      "name": "gw2-mapcompletion",
-      "owner": "Todd0042",
-      "html_url": "https://github.com/Todd0042/gw2-mapcompletion",
-      "description": "",
-      "topics": [],
-      "language": null,
-      "stars": 0,
-      "archived": true,
-      "pushed_at": "2026-11-24T08:49:38Z",
-      "license": null,
-      "points": 50,
-      "band": "elevated",
-      "signals": [
-        {
-          "id": "injection",
-          "label": "Client injection or hooking",
-          "weight": 25,
-          "policy": "ua-third-party-programs",
-          "explain": "Loads code into the game process, typically via a proxy DLL or graphics hook.",
-          "evidence": [
-            "matched \"addon loader\""
-          ]
-        },
-        {
-          "id": "unsigned_binaries",
-          "label": "Ships prebuilt binaries",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
-          "evidence": [
-            "release asset mapcompletiontracker.dll"
-          ]
-        },
-        {
-          "id": "archived",
-          "label": "Archived repository",
-          "weight": 10,
-          "policy": "support-own-risk",
-          "explain": "The project is archived and will not be updated after game patches.",
-          "evidence": [
-            "repository is archived on GitHub"
-          ]
-        },
-        {
-          "id": "no_license",
-          "label": "No license",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No declared license, so redistribution and auditing terms are unclear.",
-          "evidence": [
-            "no license detected by GitHub"
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "0 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
-      "full_name": "Todd0042/gw2-meta-train",
-      "name": "gw2-meta-train",
-      "owner": "Todd0042",
-      "html_url": "https://github.com/Todd0042/gw2-meta-train",
-      "description": "",
-      "topics": [],
-      "language": "C++",
-      "stars": 0,
-      "archived": true,
-      "pushed_at": "2026-11-24T08:49:49Z",
-      "license": null,
-      "points": 50,
-      "band": "elevated",
-      "signals": [
-        {
-          "id": "injection",
-          "label": "Client injection or hooking",
-          "weight": 25,
-          "policy": "ua-third-party-programs",
-          "explain": "Loads code into the game process, typically via a proxy DLL or graphics hook.",
-          "evidence": [
-            "matched \"D3D11\""
-          ]
-        },
-        {
-          "id": "unsigned_binaries",
-          "label": "Ships prebuilt binaries",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
-          "evidence": [
-            "release asset metatrain.dll"
-          ]
-        },
-        {
-          "id": "archived",
-          "label": "Archived repository",
-          "weight": 10,
-          "policy": "support-own-risk",
-          "explain": "The project is archived and will not be updated after game patches.",
-          "evidence": [
-            "repository is archived on GitHub"
-          ]
-        },
-        {
-          "id": "no_license",
-          "label": "No license",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No declared license, so redistribution and auditing terms are unclear.",
-          "evidence": [
-            "no license detected by GitHub"
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "0 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
-      "full_name": "Todd0042/gw2-raid-guide",
-      "name": "gw2-raid-guide",
-      "owner": "Todd0042",
-      "html_url": "https://github.com/Todd0042/gw2-raid-guide",
-      "description": "",
-      "topics": [],
-      "language": "C++",
-      "stars": 0,
-      "archived": true,
-      "pushed_at": "2026-11-24T08:49:59Z",
-      "license": null,
-      "points": 50,
-      "band": "elevated",
-      "signals": [
-        {
-          "id": "injection",
-          "label": "Client injection or hooking",
-          "weight": 25,
-          "policy": "ua-third-party-programs",
-          "explain": "Loads code into the game process, typically via a proxy DLL or graphics hook.",
-          "evidence": [
-            "ships raidguide.dll"
-          ]
-        },
-        {
-          "id": "unsigned_binaries",
-          "label": "Ships prebuilt binaries",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
-          "evidence": [
-            "release asset raidguide.dll"
-          ]
-        },
-        {
-          "id": "archived",
-          "label": "Archived repository",
-          "weight": 10,
-          "policy": "support-own-risk",
-          "explain": "The project is archived and will not be updated after game patches.",
-          "evidence": [
-            "repository is archived on GitHub"
-          ]
-        },
-        {
-          "id": "no_license",
-          "label": "No license",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No declared license, so redistribution and auditing terms are unclear.",
-          "evidence": [
-            "no license detected by GitHub"
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "0 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
       "full_name": "Todd0042/gw2-Squad-Manager-release",
       "name": "gw2-Squad-Manager-release",
       "owner": "Todd0042",
@@ -2850,75 +2640,6 @@
           "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
           "evidence": [
             "release asset gw2-squad-manager.dll"
-          ]
-        },
-        {
-          "id": "archived",
-          "label": "Archived repository",
-          "weight": 10,
-          "policy": "support-own-risk",
-          "explain": "The project is archived and will not be updated after game patches.",
-          "evidence": [
-            "repository is archived on GitHub"
-          ]
-        },
-        {
-          "id": "no_license",
-          "label": "No license",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No declared license, so redistribution and auditing terms are unclear.",
-          "evidence": [
-            "no license detected by GitHub"
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "0 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
-      "full_name": "Todd0042/gw2-Waitingame",
-      "name": "gw2-Waitingame",
-      "owner": "Todd0042",
-      "html_url": "https://github.com/Todd0042/gw2-Waitingame",
-      "description": "for those times you're waiting for a mets or world boss.",
-      "topics": [],
-      "language": "C",
-      "stars": 0,
-      "archived": true,
-      "pushed_at": "2026-11-24T08:50:40Z",
-      "license": null,
-      "points": 50,
-      "band": "elevated",
-      "signals": [
-        {
-          "id": "injection",
-          "label": "Client injection or hooking",
-          "weight": 25,
-          "policy": "ua-third-party-programs",
-          "explain": "Loads code into the game process, typically via a proxy DLL or graphics hook.",
-          "evidence": [
-            "ships waitingame.dll"
-          ]
-        },
-        {
-          "id": "unsigned_binaries",
-          "label": "Ships prebuilt binaries",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
-          "evidence": [
-            "release asset waitingame.dll"
           ]
         },
         {
@@ -3207,7 +2928,7 @@
       "language": "C++",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-30T15:06:35Z",
+      "pushed_at": "2026-12-02T09:42:58Z",
       "license": "GPL-3.0",
       "points": 45,
       "band": "elevated",
@@ -3762,7 +3483,7 @@
       "language": null,
       "stars": 1,
       "archived": false,
-      "pushed_at": "2026-11-29T13:24:22Z",
+      "pushed_at": "2026-12-01T14:39:01Z",
       "license": null,
       "points": 40,
       "band": "moderate",
@@ -3888,7 +3609,7 @@
       "language": "C#",
       "stars": 158,
       "archived": false,
-      "pushed_at": "2026-11-28T14:12:21Z",
+      "pushed_at": "2026-11-30T15:53:05Z",
       "license": "MIT",
       "points": 40,
       "band": "moderate",
@@ -3921,7 +3642,7 @@
       "language": "Python",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-13T17:26:13Z",
+      "pushed_at": "2026-12-01T22:47:26Z",
       "license": "MIT",
       "points": 40,
       "band": "moderate",
@@ -4137,7 +3858,7 @@
       "language": "Rust",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-29T22:14:07Z",
+      "pushed_at": "2026-12-02T09:06:18Z",
       "license": null,
       "points": 40,
       "band": "moderate",
@@ -5961,7 +5682,7 @@
         "guild-wars-trainer"
       ],
       "language": "C++",
-      "stars": 245,
+      "stars": 202,
       "archived": false,
       "pushed_at": "2026-11-30T06:00:36Z",
       "license": "MIT",
@@ -5985,7 +5706,7 @@
           "policy": "support-own-risk",
           "explain": "Widely used and pushed recently, so problems surface fast.",
           "evidence": [
-            "245 stars, last push 0 months ago"
+            "202 stars, last push 0 months ago"
           ]
         }
       ],
@@ -6486,6 +6207,65 @@
       "assessment": null
     },
     {
+      "full_name": "NexusMyBeloved/GW2CleanFeed",
+      "name": "GW2CleanFeed",
+      "owner": "NexusMyBeloved",
+      "html_url": "https://github.com/NexusMyBeloved/GW2CleanFeed",
+      "description": "",
+      "topics": [],
+      "language": "C++",
+      "stars": 2,
+      "archived": false,
+      "pushed_at": "2026-12-01T13:43:23Z",
+      "license": null,
+      "points": 40,
+      "band": "moderate",
+      "signals": [
+        {
+          "id": "injection",
+          "label": "Client injection or hooking",
+          "weight": 25,
+          "policy": "ua-third-party-programs",
+          "explain": "Loads code into the game process, typically via a proxy DLL or graphics hook.",
+          "evidence": [
+            "ships gw2cleanfeed.dll"
+          ]
+        },
+        {
+          "id": "unsigned_binaries",
+          "label": "Ships prebuilt binaries",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
+          "evidence": [
+            "release asset gw2cleanfeed.dll"
+          ]
+        },
+        {
+          "id": "no_license",
+          "label": "No license",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "No declared license, so redistribution and auditing terms are unclear.",
+          "evidence": [
+            "no license detected by GitHub"
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "2 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": null
+    },
+    {
       "full_name": "NINTEH-cloud/FPSBuddy",
       "name": "FPSBuddy",
       "owner": "NINTEH-cloud",
@@ -6495,7 +6275,7 @@
       "language": null,
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-26T23:25:46Z",
+      "pushed_at": "2026-11-30T23:30:06Z",
       "license": null,
       "points": 40,
       "band": "moderate",
@@ -7203,6 +6983,65 @@
       "assessment": null
     },
     {
+      "full_name": "remsysc/gw2-meta-helper",
+      "name": "gw2-meta-helper",
+      "owner": "remsysc",
+      "html_url": "https://github.com/remsysc/gw2-meta-helper",
+      "description": "",
+      "topics": [],
+      "language": "Rust",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-02T08:25:25Z",
+      "license": null,
+      "points": 40,
+      "band": "moderate",
+      "signals": [
+        {
+          "id": "injection",
+          "label": "Client injection or hooking",
+          "weight": 25,
+          "policy": "ua-third-party-programs",
+          "explain": "Loads code into the game process, typically via a proxy DLL or graphics hook.",
+          "evidence": [
+            "ships gw2_meta_helper.dll"
+          ]
+        },
+        {
+          "id": "unsigned_binaries",
+          "label": "Ships prebuilt binaries",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
+          "evidence": [
+            "release asset gw2_meta_helper.dll"
+          ]
+        },
+        {
+          "id": "no_license",
+          "label": "No license",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "No declared license, so redistribution and auditing terms are unclear.",
+          "evidence": [
+            "no license detected by GitHub"
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "0 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": null
+    },
+    {
       "full_name": "Rendannor/Blish-HUB-Speed-Indicator-Module",
       "name": "Blish-HUB-Speed-Indicator-Module",
       "owner": "Rendannor",
@@ -7781,7 +7620,7 @@
       "language": "Rust",
       "stars": 2,
       "archived": false,
-      "pushed_at": "2026-11-27T18:04:46Z",
+      "pushed_at": "2026-12-01T22:40:20Z",
       "license": "MIT",
       "points": 35,
       "band": "moderate",
@@ -7869,6 +7708,55 @@
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
             "1 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": null
+    },
+    {
+      "full_name": "BoyC/GW2TacO",
+      "name": "GW2TacO",
+      "owner": "BoyC",
+      "html_url": "https://github.com/BoyC/GW2TacO",
+      "description": "Guild Wars 2 Tactical Overlay (GW2TacO)",
+      "topics": [],
+      "language": "C",
+      "stars": 253,
+      "archived": false,
+      "pushed_at": "2025-12-01T09:23:24Z",
+      "license": null,
+      "points": 35,
+      "band": "moderate",
+      "signals": [
+        {
+          "id": "injection",
+          "label": "Client injection or hooking",
+          "weight": 25,
+          "policy": "ua-third-party-programs",
+          "explain": "Loads code into the game process, typically via a proxy DLL or graphics hook.",
+          "evidence": [
+            "ships bugsplat.dll"
+          ]
+        },
+        {
+          "id": "stale_12m",
+          "label": "Slow maintenance (1-2 years)",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "No pushes in over a year.",
+          "evidence": [
+            "last push 12 months ago"
+          ]
+        },
+        {
+          "id": "no_license",
+          "label": "No license",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "No declared license, so redistribution and auditing terms are unclear.",
+          "evidence": [
+            "no license detected by GitHub"
           ]
         }
       ],
@@ -8234,9 +8122,9 @@
       "description": "A combat meter, log recorder and plugin-powered overlay for Guild Wars 2. Windows and Linux (Proton, Steam Deck included).",
       "topics": [],
       "language": "Rust",
-      "stars": 1,
+      "stars": 2,
       "archived": false,
-      "pushed_at": "2026-11-30T11:33:07Z",
+      "pushed_at": "2026-12-02T09:45:43Z",
       "license": "MIT",
       "points": 35,
       "band": "moderate",
@@ -8258,7 +8146,7 @@
           "policy": "support-own-risk",
           "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
           "evidence": [
-            "release asset axidps-1.0.11-setup.exe"
+            "release asset axidps-1.0.22-setup.exe"
           ]
         },
         {
@@ -8268,7 +8156,7 @@
           "policy": "support-own-risk",
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
-            "1 stars"
+            "2 stars"
           ]
         }
       ],
@@ -8443,7 +8331,7 @@
       "language": "Python",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-22T18:30:16Z",
+      "pushed_at": "2026-12-01T19:16:51Z",
       "license": "MIT",
       "points": 35,
       "band": "moderate",
@@ -8888,7 +8776,7 @@
       "description": "",
       "topics": [],
       "language": "C++",
-      "stars": 1,
+      "stars": 2,
       "archived": false,
       "pushed_at": "2026-11-28T19:09:56Z",
       "license": "MIT",
@@ -8922,7 +8810,7 @@
           "policy": "support-own-risk",
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
-            "1 stars"
+            "2 stars"
           ]
         }
       ],
@@ -8937,7 +8825,7 @@
       "description": "",
       "topics": [],
       "language": "C++",
-      "stars": 3,
+      "stars": 4,
       "archived": false,
       "pushed_at": "2026-11-30T06:23:30Z",
       "license": "MIT",
@@ -8971,7 +8859,7 @@
           "policy": "support-own-risk",
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
-            "3 stars"
+            "4 stars"
           ]
         }
       ],
@@ -9187,7 +9075,7 @@
       "description": "Public part of Guild Wars 2 addon: True World Completion",
       "topics": [],
       "language": "C++",
-      "stars": 3,
+      "stars": 2,
       "archived": false,
       "pushed_at": "2026-09-20T11:52:37Z",
       "license": "WTFPL",
@@ -9221,7 +9109,7 @@
           "policy": "support-own-risk",
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
-            "3 stars"
+            "2 stars"
           ]
         }
       ],
@@ -9397,7 +9285,7 @@
       "description": "Nexus addon for GW2 which displays the time spent in combat.",
       "topics": [],
       "language": "C++",
-      "stars": 1,
+      "stars": 0,
       "archived": false,
       "pushed_at": "2026-07-04T08:00:42Z",
       "license": "MIT",
@@ -9431,7 +9319,7 @@
           "policy": "support-own-risk",
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
-            "1 stars"
+            "0 stars"
           ]
         }
       ],
@@ -10154,9 +10042,9 @@
         "rtae"
       ],
       "language": "C++",
-      "stars": 184,
+      "stars": 183,
       "archived": false,
-      "pushed_at": "2026-11-30T14:02:00Z",
+      "pushed_at": "2026-12-01T23:37:27Z",
       "license": null,
       "points": 35,
       "band": "moderate",
@@ -10303,7 +10191,7 @@
       "language": "C++",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-25T15:55:22Z",
+      "pushed_at": "2026-12-01T04:10:35Z",
       "license": "MIT",
       "points": 35,
       "band": "moderate",
@@ -10718,7 +10606,7 @@
       "language": "Rust",
       "stars": 3,
       "archived": false,
-      "pushed_at": "2026-11-17T23:28:27Z",
+      "pushed_at": "2026-12-01T19:12:15Z",
       "license": "MIT",
       "points": 35,
       "band": "moderate",
@@ -10751,6 +10639,104 @@
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
             "3 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": null
+    },
+    {
+      "full_name": "woaihsw/gw2-no-dash",
+      "name": "gw2-no-dash",
+      "owner": "woaihsw",
+      "html_url": "https://github.com/woaihsw/gw2-no-dash",
+      "description": "",
+      "topics": [],
+      "language": "C++",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-01T14:24:05Z",
+      "license": "MIT",
+      "points": 35,
+      "band": "moderate",
+      "signals": [
+        {
+          "id": "injection",
+          "label": "Client injection or hooking",
+          "weight": 25,
+          "policy": "ua-third-party-programs",
+          "explain": "Loads code into the game process, typically via a proxy DLL or graphics hook.",
+          "evidence": [
+            "matched \"detour\""
+          ]
+        },
+        {
+          "id": "unsigned_binaries",
+          "label": "Ships prebuilt binaries",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
+          "evidence": [
+            "release asset no-dash.dll"
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "0 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": null
+    },
+    {
+      "full_name": "woaihsw/gw2-regions-of-tyria",
+      "name": "gw2-regions-of-tyria",
+      "owner": "woaihsw",
+      "html_url": "https://github.com/woaihsw/gw2-regions-of-tyria",
+      "description": "",
+      "topics": [],
+      "language": "C++",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-01T14:24:22Z",
+      "license": "MIT",
+      "points": 35,
+      "band": "moderate",
+      "signals": [
+        {
+          "id": "injection",
+          "label": "Client injection or hooking",
+          "weight": 25,
+          "policy": "ua-third-party-programs",
+          "explain": "Loads code into the game process, typically via a proxy DLL or graphics hook.",
+          "evidence": [
+            "matched \"inject\""
+          ]
+        },
+        {
+          "id": "unsigned_binaries",
+          "label": "Ships prebuilt binaries",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
+          "evidence": [
+            "release asset regions-of-tyria.dll"
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "0 stars"
           ]
         }
       ],
@@ -11216,28 +11202,38 @@
       "assessment": null
     },
     {
-      "full_name": "BoyC/GW2TacO",
-      "name": "GW2TacO",
-      "owner": "BoyC",
-      "html_url": "https://github.com/BoyC/GW2TacO",
-      "description": "Guild Wars 2 Tactical Overlay (GW2TacO)",
+      "full_name": "discretize/gw2-api-extended",
+      "name": "gw2-api-extended",
+      "owner": "discretize",
+      "html_url": "https://github.com/discretize/gw2-api-extended",
+      "description": "",
       "topics": [],
-      "language": "C",
-      "stars": 253,
-      "archived": false,
-      "pushed_at": "2025-12-01T09:23:24Z",
+      "language": "TypeScript",
+      "stars": 1,
+      "archived": true,
+      "pushed_at": "2024-11-30T11:40:16Z",
       "license": null,
       "points": 30,
       "band": "moderate",
       "signals": [
         {
-          "id": "injection",
-          "label": "Client injection or hooking",
-          "weight": 25,
-          "policy": "ua-third-party-programs",
-          "explain": "Loads code into the game process, typically via a proxy DLL or graphics hook.",
+          "id": "archived",
+          "label": "Archived repository",
+          "weight": 10,
+          "policy": "support-own-risk",
+          "explain": "The project is archived and will not be updated after game patches.",
           "evidence": [
-            "ships bugsplat.dll"
+            "repository is archived on GitHub"
+          ]
+        },
+        {
+          "id": "stale_24m",
+          "label": "Unmaintained (2+ years)",
+          "weight": 10,
+          "policy": "support-own-risk",
+          "explain": "No pushes in over two years.",
+          "evidence": [
+            "last push 24 months ago"
           ]
         },
         {
@@ -11248,6 +11244,16 @@
           "explain": "No declared license, so redistribution and auditing terms are unclear.",
           "evidence": [
             "no license detected by GitHub"
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "1 stars"
           ]
         }
       ],
@@ -11636,7 +11642,7 @@
       "language": "Shell",
       "stars": 2,
       "archived": false,
-      "pushed_at": "2026-11-30T14:58:05Z",
+      "pushed_at": "2026-11-30T22:41:15Z",
       "license": "Zlib",
       "points": 30,
       "band": "moderate",
@@ -11774,7 +11780,7 @@
       "description": "",
       "topics": [],
       "language": "C++",
-      "stars": 116,
+      "stars": 115,
       "archived": false,
       "pushed_at": "2026-10-04T19:58:30Z",
       "license": "MIT",
@@ -12034,7 +12040,7 @@
       "language": "C++",
       "stars": 22,
       "archived": false,
-      "pushed_at": "2026-06-14T11:16:47Z",
+      "pushed_at": "2026-12-01T21:17:46Z",
       "license": "MIT",
       "points": 30,
       "band": "moderate",
@@ -12094,7 +12100,7 @@
       "language": "TypeScript",
       "stars": 45,
       "archived": false,
-      "pushed_at": "2026-11-30T04:39:09Z",
+      "pushed_at": "2026-12-02T05:05:11Z",
       "license": null,
       "points": 30,
       "band": "moderate",
@@ -12139,7 +12145,7 @@
         "quality-of-life"
       ],
       "language": "C++",
-      "stars": 20,
+      "stars": 21,
       "archived": false,
       "pushed_at": "2026-08-19T08:40:01Z",
       "license": "GPL-3.0",
@@ -12227,45 +12233,6 @@
         "policy": "ua-third-party-programs",
         "assessed_at": "2026-09-20"
       }
-    },
-    {
-      "full_name": "tjhhhhhwwh/gw2-nexus-timer",
-      "name": "gw2-nexus-timer",
-      "owner": "tjhhhhhwwh",
-      "html_url": "https://github.com/tjhhhhhwwh/gw2-nexus-timer",
-      "description": "",
-      "topics": [],
-      "language": "C++",
-      "stars": 1,
-      "archived": false,
-      "pushed_at": "2026-11-24T12:12:03Z",
-      "license": "Apache-2.0",
-      "points": 30,
-      "band": "moderate",
-      "signals": [
-        {
-          "id": "injection",
-          "label": "Client injection or hooking",
-          "weight": 25,
-          "policy": "ua-third-party-programs",
-          "explain": "Loads code into the game process, typically via a proxy DLL or graphics hook.",
-          "evidence": [
-            "matched \"d3d11\""
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "1 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
     },
     {
       "full_name": "Todd0042/gw2-pact-nexus-plugin",
@@ -12365,7 +12332,7 @@
         "rust"
       ],
       "language": "Rust",
-      "stars": 74,
+      "stars": 73,
       "archived": false,
       "pushed_at": "2026-09-23T13:41:30Z",
       "license": "LGPL-3.0",
@@ -12500,65 +12467,6 @@
           "explain": "No declared license, so redistribution and auditing terms are unclear.",
           "evidence": [
             "no license detected by GitHub"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
-      "full_name": "discretize/gw2-api-extended",
-      "name": "gw2-api-extended",
-      "owner": "discretize",
-      "html_url": "https://github.com/discretize/gw2-api-extended",
-      "description": "",
-      "topics": [],
-      "language": "TypeScript",
-      "stars": 1,
-      "archived": true,
-      "pushed_at": "2024-11-30T11:40:16Z",
-      "license": null,
-      "points": 25,
-      "band": "moderate",
-      "signals": [
-        {
-          "id": "archived",
-          "label": "Archived repository",
-          "weight": 10,
-          "policy": "support-own-risk",
-          "explain": "The project is archived and will not be updated after game patches.",
-          "evidence": [
-            "repository is archived on GitHub"
-          ]
-        },
-        {
-          "id": "stale_12m",
-          "label": "Slow maintenance (1-2 years)",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No pushes in over a year.",
-          "evidence": [
-            "last push 24 months ago"
-          ]
-        },
-        {
-          "id": "no_license",
-          "label": "No license",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No declared license, so redistribution and auditing terms are unclear.",
-          "evidence": [
-            "no license detected by GitHub"
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "1 stars"
           ]
         }
       ],
@@ -12761,7 +12669,7 @@
       "language": "Python",
       "stars": 14,
       "archived": false,
-      "pushed_at": "2026-11-30T14:46:20Z",
+      "pushed_at": "2026-12-01T12:06:45Z",
       "license": "MIT",
       "points": 25,
       "band": "moderate",
@@ -13425,7 +13333,7 @@
           "policy": "support-own-risk",
           "explain": "No pushes in over two years.",
           "evidence": [
-            "last push 161 months ago"
+            "last push 162 months ago"
           ]
         },
         {
@@ -14068,7 +13976,7 @@
           "policy": "support-own-risk",
           "explain": "No pushes in over two years.",
           "evidence": [
-            "last push 66 months ago"
+            "last push 67 months ago"
           ]
         },
         {
@@ -14269,7 +14177,7 @@
           "policy": "support-own-risk",
           "explain": "No pushes in over two years.",
           "evidence": [
-            "last push 159 months ago"
+            "last push 160 months ago"
           ]
         },
         {
@@ -14429,7 +14337,7 @@
           "policy": "support-own-risk",
           "explain": "No pushes in over two years.",
           "evidence": [
-            "last push 39 months ago"
+            "last push 40 months ago"
           ]
         },
         {
@@ -14973,7 +14881,7 @@
           "policy": "support-own-risk",
           "explain": "No pushes in over two years.",
           "evidence": [
-            "last push 45 months ago"
+            "last push 46 months ago"
           ]
         },
         {
@@ -15390,7 +15298,7 @@
           "policy": "support-own-risk",
           "explain": "No pushes in over two years.",
           "evidence": [
-            "last push 89 months ago"
+            "last push 90 months ago"
           ]
         },
         {
@@ -15684,7 +15592,7 @@
           "policy": "support-own-risk",
           "explain": "No pushes in over two years.",
           "evidence": [
-            "last push 168 months ago"
+            "last push 169 months ago"
           ]
         },
         {
@@ -17687,7 +17595,7 @@
           "policy": "support-own-risk",
           "explain": "No pushes in over a year.",
           "evidence": [
-            "last push 16 months ago"
+            "last push 17 months ago"
           ]
         },
         {
@@ -18067,7 +17975,7 @@
           "policy": "support-own-risk",
           "explain": "No pushes in over a year.",
           "evidence": [
-            "last push 22 months ago"
+            "last push 23 months ago"
           ]
         },
         {
@@ -19241,7 +19149,7 @@
           "policy": "support-own-risk",
           "explain": "No pushes in over two years.",
           "evidence": [
-            "last push 26 months ago"
+            "last push 27 months ago"
           ]
         },
         {
@@ -19542,7 +19450,7 @@
         "reffect-pack"
       ],
       "language": "JavaScript",
-      "stars": 9,
+      "stars": 8,
       "archived": false,
       "pushed_at": "2025-11-17T22:55:08Z",
       "license": null,
@@ -19576,7 +19484,7 @@
           "policy": "support-own-risk",
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
-            "9 stars"
+            "8 stars"
           ]
         }
       ],
@@ -19838,7 +19746,7 @@
           "policy": "support-own-risk",
           "explain": "No pushes in over a year.",
           "evidence": [
-            "last push 16 months ago"
+            "last push 17 months ago"
           ]
         },
         {
@@ -19952,6 +19860,55 @@
         "policy": "ua-third-party-programs",
         "assessed_at": "2026-09-20"
       }
+    },
+    {
+      "full_name": "toxic3000/alfa-wars",
+      "name": "alfa-wars",
+      "owner": "toxic3000",
+      "html_url": "https://github.com/toxic3000/alfa-wars",
+      "description": "Guía paso a paso para Guild Wars 2 (La Jauría)",
+      "topics": [],
+      "language": "C#",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-02T06:50:44Z",
+      "license": null,
+      "points": 15,
+      "band": "low",
+      "signals": [
+        {
+          "id": "unsigned_binaries",
+          "label": "Ships prebuilt binaries",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
+          "evidence": [
+            "release asset instalar-alfawars.exe"
+          ]
+        },
+        {
+          "id": "no_license",
+          "label": "No license",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "No declared license, so redistribution and auditing terms are unclear.",
+          "evidence": [
+            "no license detected by GitHub"
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "0 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": null
     },
     {
       "full_name": "Vbitz/gw2api",
@@ -20523,7 +20480,7 @@
       "language": null,
       "stars": 1,
       "archived": false,
-      "pushed_at": "2026-11-30T03:21:09Z",
+      "pushed_at": "2026-12-01T06:04:14Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -20842,7 +20799,7 @@
       "language": "Rust",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-10T13:00:52Z",
+      "pushed_at": "2026-12-01T19:47:35Z",
       "license": "MIT",
       "points": 10,
       "band": "low",
@@ -21016,7 +20973,7 @@
       "language": "HTML",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-17T21:40:41Z",
+      "pushed_at": "2026-11-30T19:28:09Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -21133,7 +21090,7 @@
       "language": "HTML",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-29T01:49:36Z",
+      "pushed_at": "2026-12-02T05:37:14Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -21367,7 +21324,7 @@
       "language": "JavaScript",
       "stars": 3,
       "archived": false,
-      "pushed_at": "2026-11-29T22:14:20Z",
+      "pushed_at": "2026-12-02T09:04:58Z",
       "license": "GPL-3.0",
       "points": 10,
       "band": "low",
@@ -21379,7 +21336,7 @@
           "policy": "support-own-risk",
           "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
           "evidence": [
-            "release asset axiforge-1.7.0.exe"
+            "release asset axiforge-1.7.4.exe"
           ]
         },
         {
@@ -21445,7 +21402,7 @@
       "language": "TypeScript",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-29T22:14:01Z",
+      "pushed_at": "2026-12-02T09:04:59Z",
       "license": "GPL-3.0",
       "points": 10,
       "band": "low",
@@ -21457,7 +21414,7 @@
           "policy": "support-own-risk",
           "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
           "evidence": [
-            "release asset axipulse-0.5.2-setup.exe"
+            "release asset axipulse-0.5.3-setup.exe"
           ]
         },
         {
@@ -21507,6 +21464,45 @@
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
             "0 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": null
+    },
+    {
+      "full_name": "darkharasho/gw2-class-icons",
+      "name": "gw2-class-icons",
+      "owner": "darkharasho",
+      "html_url": "https://github.com/darkharasho/gw2-class-icons",
+      "description": "",
+      "topics": [],
+      "language": "JavaScript",
+      "stars": 3,
+      "archived": false,
+      "pushed_at": "2026-12-02T08:41:08Z",
+      "license": null,
+      "points": 10,
+      "band": "low",
+      "signals": [
+        {
+          "id": "no_license",
+          "label": "No license",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "No declared license, so redistribution and auditing terms are unclear.",
+          "evidence": [
+            "no license detected by GitHub"
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "3 stars"
           ]
         }
       ],
@@ -22005,45 +22001,6 @@
       "assessment": null
     },
     {
-      "full_name": "Eilys/gw2-collections",
-      "name": "gw2-collections",
-      "owner": "Eilys",
-      "html_url": "https://github.com/Eilys/gw2-collections",
-      "description": "liste des collections de gw2",
-      "topics": [],
-      "language": "TypeScript",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-11-24T18:52:37Z",
-      "license": null,
-      "points": 10,
-      "band": "low",
-      "signals": [
-        {
-          "id": "no_license",
-          "label": "No license",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No declared license, so redistribution and auditing terms are unclear.",
-          "evidence": [
-            "no license detected by GitHub"
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "0 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
       "full_name": "ekoll/gw2-reffect-boosterspack",
       "name": "gw2-reffect-boosterspack",
       "owner": "ekoll",
@@ -22118,45 +22075,6 @@
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
             "2 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
-      "full_name": "Everless-Zonks/GW2-Class-Icons",
-      "name": "GW2-Class-Icons",
-      "owner": "Everless-Zonks",
-      "html_url": "https://github.com/Everless-Zonks/GW2-Class-Icons",
-      "description": "Just needed somewhere to pick up the icons from :>",
-      "topics": [],
-      "language": null,
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-11-24T20:04:24Z",
-      "license": null,
-      "points": 10,
-      "band": "low",
-      "signals": [
-        {
-          "id": "no_license",
-          "label": "No license",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No declared license, so redistribution and auditing terms are unclear.",
-          "evidence": [
-            "no license detected by GitHub"
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "0 stars"
           ]
         }
       ],
@@ -22329,7 +22247,7 @@
       "language": "Python",
       "stars": 1,
       "archived": false,
-      "pushed_at": "2026-11-30T13:16:50Z",
+      "pushed_at": "2026-11-30T18:11:55Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -22368,7 +22286,7 @@
       "language": "HTML",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-30T11:54:41Z",
+      "pushed_at": "2026-12-02T02:30:48Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -22407,7 +22325,7 @@
       "language": "HTML",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-29T18:00:07Z",
+      "pushed_at": "2026-12-02T04:00:16Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -22430,45 +22348,6 @@
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
             "0 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
-      "full_name": "gasment/xiaomi_gw2_otbr_project",
-      "name": "xiaomi_gw2_otbr_project",
-      "owner": "gasment",
-      "html_url": "https://github.com/gasment/xiaomi_gw2_otbr_project",
-      "description": "Xiaomi Multimode Gateway 2 OpenThread Border Router",
-      "topics": [],
-      "language": "C",
-      "stars": 2,
-      "archived": false,
-      "pushed_at": "2026-11-24T14:38:12Z",
-      "license": "MIT",
-      "points": 10,
-      "band": "low",
-      "signals": [
-        {
-          "id": "unsigned_binaries",
-          "label": "Ships prebuilt binaries",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
-          "evidence": [
-            "release asset migateway2autodeploy-0.3.1.exe"
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "2 stars"
           ]
         }
       ],
@@ -22508,318 +22387,6 @@
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
             "3 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
-      "full_name": "ghc-cloneRepoStaging-scaAndRenovate3/12358_Amy-Walker_1130_151150_ghc_gw2_failed_1130_151719",
-      "name": "12358_Amy-Walker_1130_151150_ghc_gw2_failed_1130_151719",
-      "owner": "ghc-cloneRepoStaging-scaAndRenovate3",
-      "html_url": "https://github.com/ghc-cloneRepoStaging-scaAndRenovate3/12358_Amy-Walker_1130_151150_ghc_gw2_failed_1130_151719",
-      "description": "",
-      "topics": [],
-      "language": "Python",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-11-30T15:12:01Z",
-      "license": null,
-      "points": 10,
-      "band": "low",
-      "signals": [
-        {
-          "id": "no_license",
-          "label": "No license",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No declared license, so redistribution and auditing terms are unclear.",
-          "evidence": [
-            "no license detected by GitHub"
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "0 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
-      "full_name": "ghc-cloneRepoStaging-scaAndRenovate3/12358_Leah-Cox_1130_150541_ghc_gw2_failed_1130_151147",
-      "name": "12358_Leah-Cox_1130_150541_ghc_gw2_failed_1130_151147",
-      "owner": "ghc-cloneRepoStaging-scaAndRenovate3",
-      "html_url": "https://github.com/ghc-cloneRepoStaging-scaAndRenovate3/12358_Leah-Cox_1130_150541_ghc_gw2_failed_1130_151147",
-      "description": "",
-      "topics": [],
-      "language": "Python",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-11-30T15:06:28Z",
-      "license": null,
-      "points": 10,
-      "band": "low",
-      "signals": [
-        {
-          "id": "no_license",
-          "label": "No license",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No declared license, so redistribution and auditing terms are unclear.",
-          "evidence": [
-            "no license detected by GitHub"
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "0 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
-      "full_name": "ghc-cloneRepoStaging-scaAndRenovate3/12358_Megan-Rivera_1130_145945_ghc_gw2_failed_1130_150519",
-      "name": "12358_Megan-Rivera_1130_145945_ghc_gw2_failed_1130_150519",
-      "owner": "ghc-cloneRepoStaging-scaAndRenovate3",
-      "html_url": "https://github.com/ghc-cloneRepoStaging-scaAndRenovate3/12358_Megan-Rivera_1130_145945_ghc_gw2_failed_1130_150519",
-      "description": "",
-      "topics": [],
-      "language": "Python",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-11-30T15:00:01Z",
-      "license": null,
-      "points": 10,
-      "band": "low",
-      "signals": [
-        {
-          "id": "no_license",
-          "label": "No license",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No declared license, so redistribution and auditing terms are unclear.",
-          "evidence": [
-            "no license detected by GitHub"
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "0 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
-      "full_name": "ghc-cloneRepoStaging-scaAndRenovate3/12361_Amy-Howard_1130_144250_ghc_gw2_failed_1130_144819",
-      "name": "12361_Amy-Howard_1130_144250_ghc_gw2_failed_1130_144819",
-      "owner": "ghc-cloneRepoStaging-scaAndRenovate3",
-      "html_url": "https://github.com/ghc-cloneRepoStaging-scaAndRenovate3/12361_Amy-Howard_1130_144250_ghc_gw2_failed_1130_144819",
-      "description": "",
-      "topics": [],
-      "language": "Python",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-11-30T14:43:01Z",
-      "license": null,
-      "points": 10,
-      "band": "low",
-      "signals": [
-        {
-          "id": "no_license",
-          "label": "No license",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No declared license, so redistribution and auditing terms are unclear.",
-          "evidence": [
-            "no license detected by GitHub"
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "0 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
-      "full_name": "ghc-cloneRepoStaging-scaAndRenovate3/12361_Carol-Hall_1130_145408_ghc_gw2_failed_1130_145938",
-      "name": "12361_Carol-Hall_1130_145408_ghc_gw2_failed_1130_145938",
-      "owner": "ghc-cloneRepoStaging-scaAndRenovate3",
-      "html_url": "https://github.com/ghc-cloneRepoStaging-scaAndRenovate3/12361_Carol-Hall_1130_145408_ghc_gw2_failed_1130_145938",
-      "description": "",
-      "topics": [],
-      "language": "Python",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-11-30T14:54:20Z",
-      "license": null,
-      "points": 10,
-      "band": "low",
-      "signals": [
-        {
-          "id": "no_license",
-          "label": "No license",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No declared license, so redistribution and auditing terms are unclear.",
-          "evidence": [
-            "no license detected by GitHub"
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "0 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
-      "full_name": "ghc-cloneRepoStaging-scaAndRenovate3/12361_Mr-Robert-Vargas_1130_144827_ghc_gw2_failed_1130_145357",
-      "name": "12361_Mr-Robert-Vargas_1130_144827_ghc_gw2_failed_1130_145357",
-      "owner": "ghc-cloneRepoStaging-scaAndRenovate3",
-      "html_url": "https://github.com/ghc-cloneRepoStaging-scaAndRenovate3/12361_Mr-Robert-Vargas_1130_144827_ghc_gw2_failed_1130_145357",
-      "description": "",
-      "topics": [],
-      "language": "Python",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-11-30T14:48:39Z",
-      "license": null,
-      "points": 10,
-      "band": "low",
-      "signals": [
-        {
-          "id": "no_license",
-          "label": "No license",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No declared license, so redistribution and auditing terms are unclear.",
-          "evidence": [
-            "no license detected by GitHub"
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "0 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
-      "full_name": "ghc-cloneRepoStaging-scaAndRenovate3/14868_Daniel-Ray_1130_151722_ghc_gw2_failed_1130_152701",
-      "name": "14868_Daniel-Ray_1130_151722_ghc_gw2_failed_1130_152701",
-      "owner": "ghc-cloneRepoStaging-scaAndRenovate3",
-      "html_url": "https://github.com/ghc-cloneRepoStaging-scaAndRenovate3/14868_Daniel-Ray_1130_151722_ghc_gw2_failed_1130_152701",
-      "description": "",
-      "topics": [],
-      "language": "JavaScript",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-11-30T15:17:55Z",
-      "license": null,
-      "points": 10,
-      "band": "low",
-      "signals": [
-        {
-          "id": "no_license",
-          "label": "No license",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No declared license, so redistribution and auditing terms are unclear.",
-          "evidence": [
-            "no license detected by GitHub"
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "0 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
-      "full_name": "ghc-cloneRepoStaging-scaAndRenovate3/14868_Kelsey-Hernandez_1130_152704_ghc_gw2",
-      "name": "14868_Kelsey-Hernandez_1130_152704_ghc_gw2",
-      "owner": "ghc-cloneRepoStaging-scaAndRenovate3",
-      "html_url": "https://github.com/ghc-cloneRepoStaging-scaAndRenovate3/14868_Kelsey-Hernandez_1130_152704_ghc_gw2",
-      "description": "",
-      "topics": [],
-      "language": "JavaScript",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-11-30T15:27:36Z",
-      "license": null,
-      "points": 10,
-      "band": "low",
-      "signals": [
-        {
-          "id": "no_license",
-          "label": "No license",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No declared license, so redistribution and auditing terms are unclear.",
-          "evidence": [
-            "no license detected by GitHub"
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "0 stars"
           ]
         }
       ],
@@ -23203,7 +22770,7 @@
         "guildwars2"
       ],
       "language": "C#",
-      "stars": 465,
+      "stars": 466,
       "archived": false,
       "pushed_at": "2024-05-04T18:14:55Z",
       "license": "MIT",
@@ -23545,7 +23112,7 @@
       "language": "Svelte",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-27T17:58:37Z",
+      "pushed_at": "2026-11-30T21:20:04Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -23944,7 +23511,7 @@
       "language": "Astro",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-20T00:42:45Z",
+      "pushed_at": "2026-12-01T12:47:35Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -23991,7 +23558,7 @@
       "language": "TypeScript",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-29T21:52:20Z",
+      "pushed_at": "2026-12-02T04:13:39Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -24205,7 +23772,7 @@
       "language": "TypeScript",
       "stars": 5,
       "archived": false,
-      "pushed_at": "2026-11-29T01:26:16Z",
+      "pushed_at": "2026-12-01T22:38:04Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -24283,7 +23850,7 @@
       "language": "JavaScript",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-29T14:13:29Z",
+      "pushed_at": "2026-12-01T00:23:24Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -24322,7 +23889,7 @@
       "language": "Python",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-26T23:12:06Z",
+      "pushed_at": "2026-12-01T11:33:37Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -24551,45 +24118,6 @@
       "assessment": null
     },
     {
-      "full_name": "marcustyphoon/gw2-rotation-formatter",
-      "name": "gw2-rotation-formatter",
-      "owner": "marcustyphoon",
-      "html_url": "https://github.com/marcustyphoon/gw2-rotation-formatter",
-      "description": "Format Guild Wars 2 skill rotations straight from dps.report.",
-      "topics": [],
-      "language": "TypeScript",
-      "stars": 1,
-      "archived": false,
-      "pushed_at": "2026-11-15T12:11:42Z",
-      "license": null,
-      "points": 10,
-      "band": "low",
-      "signals": [
-        {
-          "id": "no_license",
-          "label": "No license",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No declared license, so redistribution and auditing terms are unclear.",
-          "evidence": [
-            "no license detected by GitHub"
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "1 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
       "full_name": "Marvkop/Gw2AddonManager",
       "name": "Gw2AddonManager",
       "owner": "Marvkop",
@@ -24677,7 +24205,7 @@
       "language": "CSS",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-29T22:43:20Z",
+      "pushed_at": "2026-12-01T23:23:45Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -24957,9 +24485,9 @@
         "tts"
       ],
       "language": null,
-      "stars": 11,
+      "stars": 12,
       "archived": false,
-      "pushed_at": "2026-11-29T16:46:29Z",
+      "pushed_at": "2026-12-02T07:36:39Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -24971,7 +24499,7 @@
           "policy": "support-own-risk",
           "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
           "evidence": [
-            "release asset catbridge_2.3.3_lite_setup.exe"
+            "release asset catbridge_2.3.6_lite_setup.exe"
           ]
         },
         {
@@ -25008,7 +24536,7 @@
       "language": null,
       "stars": 10,
       "archived": false,
-      "pushed_at": "2026-11-30T15:08:25Z",
+      "pushed_at": "2026-12-02T09:50:54Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -25020,7 +24548,7 @@
           "policy": "support-own-risk",
           "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
           "evidence": [
-            "release asset gw2kr_patch0.8.4.exe"
+            "release asset gw2kr_patch0.8.6.exe"
           ]
         },
         {
@@ -25031,45 +24559,6 @@
           "explain": "No declared license, so redistribution and auditing terms are unclear.",
           "evidence": [
             "no license detected by GitHub"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
-      "full_name": "Naxterra/Nax-GW2Completion",
-      "name": "Nax-GW2Completion",
-      "owner": "Naxterra",
-      "html_url": "https://github.com/Naxterra/Nax-GW2Completion",
-      "description": "Guild Wars 2 Map Completion helper",
-      "topics": [],
-      "language": "C#",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-11-15T20:03:49Z",
-      "license": null,
-      "points": 10,
-      "band": "low",
-      "signals": [
-        {
-          "id": "no_license",
-          "label": "No license",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No declared license, so redistribution and auditing terms are unclear.",
-          "evidence": [
-            "no license detected by GitHub"
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "0 stars"
           ]
         }
       ],
@@ -25131,7 +24620,85 @@
       "language": "Shell",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-30T11:25:54Z",
+      "pushed_at": "2026-12-01T19:03:05Z",
+      "license": null,
+      "points": 10,
+      "band": "low",
+      "signals": [
+        {
+          "id": "no_license",
+          "label": "No license",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "No declared license, so redistribution and auditing terms are unclear.",
+          "evidence": [
+            "no license detected by GitHub"
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "0 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": null
+    },
+    {
+      "full_name": "NoobDaddyGG/gw2-profit-picks",
+      "name": "gw2-profit-picks",
+      "owner": "NoobDaddyGG",
+      "html_url": "https://github.com/NoobDaddyGG/gw2-profit-picks",
+      "description": "Free hourly list of the most profitable Guild Wars 2 crafts and Trading Post flips",
+      "topics": [],
+      "language": "JavaScript",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-02T08:32:40Z",
+      "license": null,
+      "points": 10,
+      "band": "low",
+      "signals": [
+        {
+          "id": "no_license",
+          "label": "No license",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "No declared license, so redistribution and auditing terms are unclear.",
+          "evidence": [
+            "no license detected by GitHub"
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "0 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": null
+    },
+    {
+      "full_name": "onlypuppy/GUILD-WARS-2-.NUMBER-USERNAME-MAKER",
+      "name": "GUILD-WARS-2-.NUMBER-USERNAME-MAKER",
+      "owner": "onlypuppy",
+      "html_url": "https://github.com/onlypuppy/GUILD-WARS-2-.NUMBER-USERNAME-MAKER",
+      "description": "a simple python script that allows you to pick the 4 numbers you want for your guild wars 2 username",
+      "topics": [],
+      "language": "Python",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-01T18:15:00Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -25232,45 +24799,6 @@
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
             "0 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
-      "full_name": "PabloSnchz/gw2-factory-dashboard",
-      "name": "gw2-factory-dashboard",
-      "owner": "PabloSnchz",
-      "html_url": "https://github.com/PabloSnchz/gw2-factory-dashboard",
-      "description": "",
-      "topics": [],
-      "language": "JavaScript",
-      "stars": 1,
-      "archived": false,
-      "pushed_at": "2026-11-26T03:23:24Z",
-      "license": null,
-      "points": 10,
-      "band": "low",
-      "signals": [
-        {
-          "id": "no_license",
-          "label": "No license",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No declared license, so redistribution and auditing terms are unclear.",
-          "evidence": [
-            "no license detected by GitHub"
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "1 stars"
           ]
         }
       ],
@@ -25717,7 +25245,7 @@
       "language": "TypeScript",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-30T05:27:07Z",
+      "pushed_at": "2026-12-01T13:22:14Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -26130,7 +25658,7 @@
       "language": "JavaScript",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-26T13:26:52Z",
+      "pushed_at": "2026-12-02T02:45:45Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -26239,7 +25767,7 @@
       "language": "HTML",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-30T03:09:35Z",
+      "pushed_at": "2026-12-02T03:14:47Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -26278,7 +25806,7 @@
       "language": "C++",
       "stars": 4,
       "archived": false,
-      "pushed_at": "2026-11-26T19:34:55Z",
+      "pushed_at": "2026-12-01T20:27:59Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -26301,6 +25829,45 @@
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
             "4 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": null
+    },
+    {
+      "full_name": "Thryphore/GW2-Combat-Coach",
+      "name": "GW2-Combat-Coach",
+      "owner": "Thryphore",
+      "html_url": "https://github.com/Thryphore/GW2-Combat-Coach",
+      "description": "A coach for GW2 Combat",
+      "topics": [],
+      "language": "TypeScript",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-11-30T18:48:29Z",
+      "license": null,
+      "points": 10,
+      "band": "low",
+      "signals": [
+        {
+          "id": "no_license",
+          "label": "No license",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "No declared license, so redistribution and auditing terms are unclear.",
+          "evidence": [
+            "no license detected by GitHub"
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "0 stars"
           ]
         }
       ],
@@ -26386,6 +25953,45 @@
       "assessment": null
     },
     {
+      "full_name": "TutoQ1/gw2-Calculator",
+      "name": "gw2-Calculator",
+      "owner": "TutoQ1",
+      "html_url": "https://github.com/TutoQ1/gw2-Calculator",
+      "description": "Ideal for fast calculating, saving your time and gold for possibles error",
+      "topics": [],
+      "language": null,
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-01T21:19:49Z",
+      "license": null,
+      "points": 10,
+      "band": "low",
+      "signals": [
+        {
+          "id": "no_license",
+          "label": "No license",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "No declared license, so redistribution and auditing terms are unclear.",
+          "evidence": [
+            "no license detected by GitHub"
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "0 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": null
+    },
+    {
       "full_name": "twilliamsark/gw2_world_boss_api",
       "name": "gw2_world_boss_api",
       "owner": "twilliamsark",
@@ -26396,6 +26002,45 @@
       "stars": 0,
       "archived": false,
       "pushed_at": "2026-09-28T13:54:05Z",
+      "license": null,
+      "points": 10,
+      "band": "low",
+      "signals": [
+        {
+          "id": "no_license",
+          "label": "No license",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "No declared license, so redistribution and auditing terms are unclear.",
+          "evidence": [
+            "no license detected by GitHub"
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "0 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": null
+    },
+    {
+      "full_name": "tylerslater2012-beep/Tylex-gw2-App-Depository",
+      "name": "Tylex-gw2-App-Depository",
+      "owner": "tylerslater2012-beep",
+      "html_url": "https://github.com/tylerslater2012-beep/Tylex-gw2-App-Depository",
+      "description": "Tylex' gw2 App Depository",
+      "topics": [],
+      "language": "HTML",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-02T09:58:29Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -26519,7 +26164,7 @@
       "language": "Python",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-30T11:39:19Z",
+      "pushed_at": "2026-12-01T10:12:48Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -26644,7 +26289,7 @@
       "language": "TypeScript",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-29T14:54:36Z",
+      "pushed_at": "2026-12-01T08:20:20Z",
       "license": null,
       "points": 10,
       "band": "low",
@@ -27016,7 +26661,7 @@
       "language": "PHP",
       "stars": 1,
       "archived": false,
-      "pushed_at": "2026-11-30T13:47:02Z",
+      "pushed_at": "2026-11-30T16:21:34Z",
       "license": "GPL-2.0",
       "points": 5,
       "band": "low",
@@ -27066,6 +26711,35 @@
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
             "1 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": null
+    },
+    {
+      "full_name": "azirikly/algorithms-gw26",
+      "name": "algorithms-gw26",
+      "owner": "azirikly",
+      "html_url": "https://github.com/azirikly/algorithms-gw26",
+      "description": "GW Undergrad Algorithms website Fall 2026 ",
+      "topics": [],
+      "language": "SCSS",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-01T20:34:56Z",
+      "license": "MIT",
+      "points": 5,
+      "band": "low",
+      "signals": [
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "0 stars"
           ]
         }
       ],
@@ -27146,7 +26820,7 @@
       "language": "Go",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-30T06:01:03Z",
+      "pushed_at": "2026-12-02T05:59:59Z",
       "license": "MIT",
       "points": 5,
       "band": "low",
@@ -27159,35 +26833,6 @@
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
             "0 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
-      "full_name": "Blizz127/gw2-rust",
-      "name": "gw2-rust",
-      "owner": "Blizz127",
-      "html_url": "https://github.com/Blizz127/gw2-rust",
-      "description": "Private Guild Wars 2 Rust client work",
-      "topics": [],
-      "language": "Rust",
-      "stars": 1,
-      "archived": false,
-      "pushed_at": "2026-11-15T14:49:00Z",
-      "license": "MIT",
-      "points": 5,
-      "band": "low",
-      "signals": [
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "1 stars"
           ]
         }
       ],
@@ -27348,6 +26993,35 @@
       "assessment": null
     },
     {
+      "full_name": "chenpu17/cc-gw2",
+      "name": "cc-gw2",
+      "owner": "chenpu17",
+      "html_url": "https://github.com/chenpu17/cc-gw2",
+      "description": "",
+      "topics": [],
+      "language": "Rust",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-02T07:49:31Z",
+      "license": "MIT",
+      "points": 5,
+      "band": "low",
+      "signals": [
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "0 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": null
+    },
+    {
       "full_name": "christhegoalie/GW2_GoPathMaker",
       "name": "GW2_GoPathMaker",
       "owner": "christhegoalie",
@@ -27425,7 +27099,7 @@
       "language": "TypeScript",
       "stars": 15,
       "archived": false,
-      "pushed_at": "2026-11-29T22:14:12Z",
+      "pushed_at": "2026-12-02T09:14:34Z",
       "license": "GPL-3.0",
       "points": 5,
       "band": "low",
@@ -27437,7 +27111,7 @@
           "policy": "support-own-risk",
           "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
           "evidence": [
-            "release asset axibridge-3.25.0-setup.exe"
+            "release asset axibridge-3.25.1-setup.exe"
           ]
         }
       ],
@@ -27512,7 +27186,7 @@
       "language": "Python",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-30T09:51:07Z",
+      "pushed_at": "2026-11-30T20:42:53Z",
       "license": "MIT",
       "points": 5,
       "band": "low",
@@ -27702,7 +27376,7 @@
       "language": "TypeScript",
       "stars": 12,
       "archived": false,
-      "pushed_at": "2026-10-21T23:17:16Z",
+      "pushed_at": "2026-12-02T03:23:21Z",
       "license": null,
       "points": 5,
       "band": "low",
@@ -27905,6 +27579,48 @@
       "stars": 0,
       "archived": false,
       "pushed_at": "2026-11-30T14:22:53Z",
+      "license": "MIT",
+      "points": 5,
+      "band": "low",
+      "signals": [
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "0 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": null
+    },
+    {
+      "full_name": "gfopcadmin-ops/game-tax-calculator",
+      "name": "game-tax-calculator",
+      "owner": "gfopcadmin-ops",
+      "html_url": "https://github.com/gfopcadmin-ops/game-tax-calculator",
+      "description": "Exact in-game market-tax, gold-to-USD, gold-farming, and streamer income-tax calculator engine for WoW, EVE, FFXIV, GW2, Albion and OSRS.",
+      "topics": [
+        "albion-online",
+        "calculator",
+        "eve-online",
+        "ffxiv",
+        "finance",
+        "game-economy",
+        "gold-farming",
+        "guild-wars-2",
+        "mmo",
+        "runescape",
+        "tax",
+        "wow"
+      ],
+      "language": "JavaScript",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-01T13:32:19Z",
       "license": "MIT",
       "points": 5,
       "band": "low",
@@ -28228,7 +27944,7 @@
       "language": "TypeScript",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-25T22:07:35Z",
+      "pushed_at": "2026-12-01T03:20:58Z",
       "license": "MIT",
       "points": 5,
       "band": "low",
@@ -28261,7 +27977,7 @@
       "language": "TypeScript",
       "stars": 2,
       "archived": false,
-      "pushed_at": "2026-11-28T22:11:18Z",
+      "pushed_at": "2026-12-02T04:38:05Z",
       "license": "MIT",
       "points": 5,
       "band": "low",
@@ -28290,7 +28006,7 @@
       "language": "TypeScript",
       "stars": 4,
       "archived": false,
-      "pushed_at": "2026-11-28T02:44:27Z",
+      "pushed_at": "2026-12-02T05:10:50Z",
       "license": "MIT",
       "points": 5,
       "band": "low",
@@ -28324,7 +28040,7 @@
       "language": "TypeScript",
       "stars": 6,
       "archived": false,
-      "pushed_at": "2026-11-30T12:18:28Z",
+      "pushed_at": "2026-12-02T04:00:58Z",
       "license": "MIT",
       "points": 5,
       "band": "low",
@@ -28353,7 +28069,7 @@
       "language": "TypeScript",
       "stars": 4,
       "archived": false,
-      "pushed_at": "2026-11-28T02:37:21Z",
+      "pushed_at": "2026-12-02T06:58:40Z",
       "license": "MIT",
       "points": 5,
       "band": "low",
@@ -28958,35 +28674,6 @@
       "assessment": null
     },
     {
-      "full_name": "Mortalknight/GW2_UI",
-      "name": "GW2_UI",
-      "owner": "Mortalknight",
-      "html_url": "https://github.com/Mortalknight/GW2_UI",
-      "description": "g",
-      "topics": [],
-      "language": "Lua",
-      "stars": 88,
-      "archived": false,
-      "pushed_at": "2026-11-30T15:11:51Z",
-      "license": null,
-      "points": 5,
-      "band": "low",
-      "signals": [
-        {
-          "id": "no_license",
-          "label": "No license",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No declared license, so redistribution and auditing terms are unclear.",
-          "evidence": [
-            "no license detected by GitHub"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
       "full_name": "MuwuM/gw2-raid-tool",
       "name": "gw2-raid-tool",
       "owner": "MuwuM",
@@ -29163,7 +28850,7 @@
       "language": "JavaScript",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-30T05:38:55Z",
+      "pushed_at": "2026-12-01T13:37:12Z",
       "license": "GPL-3.0",
       "points": 5,
       "band": "low",
@@ -29221,7 +28908,7 @@
       "language": "JavaScript",
       "stars": 1,
       "archived": false,
-      "pushed_at": "2026-11-28T15:54:23Z",
+      "pushed_at": "2026-12-01T00:58:48Z",
       "license": "MIT",
       "points": 5,
       "band": "low",
@@ -29263,7 +28950,7 @@
       "language": "JavaScript",
       "stars": 1,
       "archived": false,
-      "pushed_at": "2026-11-23T23:47:38Z",
+      "pushed_at": "2026-12-01T01:45:15Z",
       "license": "MIT",
       "points": 5,
       "band": "low",
@@ -29292,7 +28979,7 @@
       "language": "JavaScript",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-27T09:15:39Z",
+      "pushed_at": "2026-12-02T06:17:46Z",
       "license": "MIT",
       "points": 5,
       "band": "low",
@@ -29471,6 +29158,35 @@
       "assessment": null
     },
     {
+      "full_name": "ricardofuly/gw2-narrator",
+      "name": "gw2-narrator",
+      "owner": "ricardofuly",
+      "html_url": "https://github.com/ricardofuly/gw2-narrator",
+      "description": "",
+      "topics": [],
+      "language": null,
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-01T22:23:00Z",
+      "license": "MIT",
+      "points": 5,
+      "band": "low",
+      "signals": [
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "0 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": null
+    },
+    {
       "full_name": "ricardofuly/gw2-rotation-coach",
       "name": "gw2-rotation-coach",
       "owner": "ricardofuly",
@@ -29578,7 +29294,7 @@
       "language": "JavaScript",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-30T15:05:56Z",
+      "pushed_at": "2026-12-01T23:04:29Z",
       "license": "MIT",
       "points": 5,
       "band": "low",
@@ -30046,42 +29762,6 @@
       "assessment": null
     },
     {
-      "full_name": "vamsi200/benq-gw2790",
-      "name": "benq-gw2790",
-      "owner": "vamsi200",
-      "html_url": "https://github.com/vamsi200/benq-gw2790",
-      "description": "a gui tool to control benq-gw2790 monitor on linux, written in c3.",
-      "topics": [
-        "benq",
-        "benq-gw2790",
-        "c3",
-        "ddcutil",
-        "monitor-control",
-        "nuklear-gui"
-      ],
-      "language": "C",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2026-11-25T05:09:15Z",
-      "license": "MIT",
-      "points": 5,
-      "band": "low",
-      "signals": [
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "0 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
       "full_name": "Wilsh/goldwarsplus",
       "name": "goldwarsplus",
       "owner": "Wilsh",
@@ -30373,45 +30053,6 @@
       "assessment": null
     },
     {
-      "full_name": "a77lic7ion/omarchy-gw2-trading-post",
-      "name": "omarchy-gw2-trading-post",
-      "owner": "a77lic7ion",
-      "html_url": "https://github.com/a77lic7ion/omarchy-gw2-trading-post",
-      "description": "GW2 Trading Post bar widget for Omarchy Quattro shell — wallet gold and Wizard's Vault dailies",
-      "topics": [],
-      "language": "QML",
-      "stars": 1,
-      "archived": false,
-      "pushed_at": "2026-11-25T13:15:40Z",
-      "license": "MIT",
-      "points": 0,
-      "band": "low",
-      "signals": [
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "1 stars"
-          ]
-        },
-        {
-          "id": "api_only",
-          "label": "Official API only",
-          "weight": -15,
-          "policy": "api-terms",
-          "explain": "Appears to use only the official Guild Wars 2 API, outside the game process.",
-          "evidence": [
-            "matched \"api.guildwars2.com\""
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
       "full_name": "akbar747/market-watch",
       "name": "market-watch",
       "owner": "akbar747",
@@ -30506,6 +30147,55 @@
       "assessment": null
     },
     {
+      "full_name": "andrewbrooke/gw2-achievement-hunter",
+      "name": "gw2-achievement-hunter",
+      "owner": "andrewbrooke",
+      "html_url": "https://github.com/andrewbrooke/gw2-achievement-hunter",
+      "description": "",
+      "topics": [],
+      "language": "TypeScript",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-12-02T09:07:45Z",
+      "license": null,
+      "points": 0,
+      "band": "low",
+      "signals": [
+        {
+          "id": "no_license",
+          "label": "No license",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "No declared license, so redistribution and auditing terms are unclear.",
+          "evidence": [
+            "no license detected by GitHub"
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "0 stars"
+          ]
+        },
+        {
+          "id": "api_only",
+          "label": "Official API only",
+          "weight": -15,
+          "policy": "api-terms",
+          "explain": "Appears to use only the official Guild Wars 2 API, outside the game process.",
+          "evidence": [
+            "matched \"api.guildwars2.com\""
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": null
+    },
+    {
       "full_name": "AntVena/tyrian-sidecar",
       "name": "tyrian-sidecar",
       "owner": "AntVena",
@@ -30515,7 +30205,7 @@
       "language": "JavaScript",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-28T04:27:06Z",
+      "pushed_at": "2026-12-02T09:29:52Z",
       "license": "GPL-3.0",
       "points": 0,
       "band": "low",
@@ -30557,7 +30247,7 @@
       "language": "C#",
       "stars": 418,
       "archived": false,
-      "pushed_at": "2026-11-29T16:38:08Z",
+      "pushed_at": "2026-12-02T09:31:43Z",
       "license": "MIT",
       "points": 0,
       "band": "low",
@@ -30737,7 +30427,7 @@
       "language": "Python",
       "stars": 1,
       "archived": false,
-      "pushed_at": "2026-11-30T07:46:35Z",
+      "pushed_at": "2026-12-01T15:40:12Z",
       "license": null,
       "points": 0,
       "band": "low",
@@ -30794,7 +30484,25 @@
       "language": "TypeScript",
       "stars": 21,
       "archived": false,
-      "pushed_at": "2026-11-15T12:12:22Z",
+      "pushed_at": "2026-12-02T03:29:54Z",
+      "license": "GPL-3.0",
+      "points": 0,
+      "band": "low",
+      "signals": [],
+      "override": null,
+      "assessment": null
+    },
+    {
+      "full_name": "Drevarr/GW2_EI_log_combiner",
+      "name": "GW2_EI_log_combiner",
+      "owner": "Drevarr",
+      "html_url": "https://github.com/Drevarr/GW2_EI_log_combiner",
+      "description": "GW2 - Elite Insight Multiple Log Summary",
+      "topics": [],
+      "language": "Python",
+      "stars": 14,
+      "archived": false,
+      "pushed_at": "2026-12-01T06:13:16Z",
       "license": "GPL-3.0",
       "points": 0,
       "band": "low",
@@ -31105,16 +30813,6 @@
       "band": "low",
       "signals": [
         {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "4 stars"
-          ]
-        },
-        {
           "id": "api_only",
           "label": "Official API only",
           "weight": -15,
@@ -31122,6 +30820,16 @@
           "explain": "Appears to use only the official Guild Wars 2 API, outside the game process.",
           "evidence": [
             "matched \"official Guild Wars 2 API\""
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "4 stars"
           ]
         }
       ],
@@ -31151,16 +30859,6 @@
       "band": "low",
       "signals": [
         {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "7 stars"
-          ]
-        },
-        {
           "id": "api_only",
           "label": "Official API only",
           "weight": -15,
@@ -31168,6 +30866,16 @@
           "explain": "Appears to use only the official Guild Wars 2 API, outside the game process.",
           "evidence": [
             "matched \"official Guild Wars 2 API\""
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "7 stars"
           ]
         }
       ],
@@ -31215,7 +30923,7 @@
       "language": "TypeScript",
       "stars": 27,
       "archived": false,
-      "pushed_at": "2026-11-30T13:42:08Z",
+      "pushed_at": "2026-12-02T07:05:01Z",
       "license": "MIT",
       "points": 0,
       "band": "low",
@@ -31632,7 +31340,7 @@
       "language": "JavaScript",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-30T01:52:16Z",
+      "pushed_at": "2026-12-01T15:09:22Z",
       "license": "MIT",
       "points": 0,
       "band": "low",
@@ -31742,6 +31450,16 @@
       "band": "low",
       "signals": [
         {
+          "id": "api_only",
+          "label": "Official API only",
+          "weight": -15,
+          "policy": "api-terms",
+          "explain": "Appears to use only the official Guild Wars 2 API, outside the game process.",
+          "evidence": [
+            "matched \"official Guild Wars 2 API\""
+          ]
+        },
+        {
           "id": "no_license",
           "label": "No license",
           "weight": 5,
@@ -31759,16 +31477,6 @@
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
             "0 stars"
-          ]
-        },
-        {
-          "id": "api_only",
-          "label": "Official API only",
-          "weight": -15,
-          "policy": "api-terms",
-          "explain": "Appears to use only the official Guild Wars 2 API, outside the game process.",
-          "evidence": [
-            "matched \"official Guild Wars 2 API\""
           ]
         }
       ],
@@ -31840,7 +31548,7 @@
       "language": "Java",
       "stars": 1,
       "archived": false,
-      "pushed_at": "2026-11-30T11:03:49Z",
+      "pushed_at": "2026-12-02T09:58:04Z",
       "license": "MIT",
       "points": 0,
       "band": "low",
@@ -31941,7 +31649,7 @@
       "language": "TypeScript",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-30T13:42:43Z",
+      "pushed_at": "2026-12-01T21:06:30Z",
       "license": "GPL-3.0",
       "points": 0,
       "band": "low",
@@ -32200,7 +31908,7 @@
       "language": "Python",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-29T14:36:15Z",
+      "pushed_at": "2026-12-02T09:49:00Z",
       "license": null,
       "points": 0,
       "band": "low",
@@ -32251,7 +31959,7 @@
       "language": "C#",
       "stars": 12,
       "archived": false,
-      "pushed_at": "2026-11-26T03:51:00Z",
+      "pushed_at": "2026-12-01T21:08:05Z",
       "license": "MIT",
       "points": 0,
       "band": "low",
@@ -32280,7 +31988,7 @@
       "language": "HTML",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-30T10:01:24Z",
+      "pushed_at": "2026-12-01T09:14:40Z",
       "license": "GPL-3.0",
       "points": 0,
       "band": "low",
@@ -32387,6 +32095,16 @@
       "band": "low",
       "signals": [
         {
+          "id": "api_only",
+          "label": "Official API only",
+          "weight": -15,
+          "policy": "api-terms",
+          "explain": "Appears to use only the official Guild Wars 2 API, outside the game process.",
+          "evidence": [
+            "matched \"official gw2 api\""
+          ]
+        },
+        {
           "id": "no_license",
           "label": "No license",
           "weight": 5,
@@ -32405,16 +32123,6 @@
           "evidence": [
             "0 stars"
           ]
-        },
-        {
-          "id": "api_only",
-          "label": "Official API only",
-          "weight": -15,
-          "policy": "api-terms",
-          "explain": "Appears to use only the official Guild Wars 2 API, outside the game process.",
-          "evidence": [
-            "matched \"official gw2 api\""
-          ]
         }
       ],
       "override": null,
@@ -32428,7 +32136,7 @@
       "description": "Guild Wars 2 Personal Trading Post - a mobile app to view your trading post transactions from anywhere",
       "topics": [],
       "language": "Dart",
-      "stars": 0,
+      "stars": 1,
       "archived": false,
       "pushed_at": "2026-11-20T05:23:51Z",
       "license": "MIT",
@@ -32452,7 +32160,7 @@
           "policy": "support-own-risk",
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
-            "0 stars"
+            "1 stars"
           ]
         }
       ],
@@ -32575,7 +32283,7 @@
       "language": "Dart",
       "stars": 0,
       "archived": false,
-      "pushed_at": "2026-11-30T08:15:30Z",
+      "pushed_at": "2026-12-02T02:20:40Z",
       "license": "MIT",
       "points": 0,
       "band": "low",
