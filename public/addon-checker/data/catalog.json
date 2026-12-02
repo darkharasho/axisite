@@ -17,12 +17,12 @@
       "min": 70
     }
   ],
-  "generated_at": "2026-12-02T23:14:19.599Z",
+  "generated_at": "2026-12-02T23:15:55.969Z",
   "scorer_fingerprint": "829933f8e4bc64d4",
   "stats": {
-    "discovered": 719,
-    "reused": 716,
-    "enriched": 3,
+    "discovered": 720,
+    "reused": 719,
+    "enriched": 1,
     "deferred": 0,
     "failures": 0
   },
@@ -19159,6 +19159,55 @@
           "explain": "No declared license, so redistribution and auditing terms are unclear.",
           "evidence": [
             "no license detected by GitHub"
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "0 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": null
+    },
+    {
+      "full_name": "Seres67/arcdps_logs_bot",
+      "name": "arcdps_logs_bot",
+      "owner": "Seres67",
+      "html_url": "https://github.com/Seres67/arcdps_logs_bot",
+      "description": "A discord bot that parses arcdps crashlogs",
+      "topics": [],
+      "language": "Rust",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2025-11-21T07:59:18Z",
+      "license": "MIT",
+      "points": 15,
+      "band": "low",
+      "signals": [
+        {
+          "id": "unsigned_binaries",
+          "label": "Ships prebuilt binaries",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
+          "evidence": [
+            "release asset windows.exe"
+          ]
+        },
+        {
+          "id": "stale_12m",
+          "label": "Slow maintenance (1-2 years)",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "No pushes in over a year.",
+          "evidence": [
+            "last push 12 months ago"
           ]
         },
         {
