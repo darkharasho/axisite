@@ -9,6 +9,15 @@
     "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-death-recap/v0.1.9/media/thumb.png"
   },
   {
+    "id": "darkharasho.session-stats",
+    "name": "Session Stats",
+    "author": "darkharasho",
+    "description": "Your kills, deaths, downs and damage added up over the session, the running fight included, with K/D and damage ratio.",
+    "repo": "darkharasho/axidps-session-stats",
+    "version": "0.1.1",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-session-stats/v0.1.1/media/thumb.png"
+  },
+  {
     "id": "darkharasho.stab-watch",
     "name": "Stab Watch",
     "author": "darkharasho",
