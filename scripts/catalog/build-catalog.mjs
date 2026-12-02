@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
-import { discover as realDiscover } from './discover.mjs'
+import { discover as realDiscover, SEEDS } from './discover.mjs'
 import { enrich as realEnrich } from './enrich.mjs'
 import { score as realScore, rescore as realRescore, BANDS } from './score.mjs'
 import { SIGNALS } from './signals.mjs'
@@ -31,7 +31,12 @@ export async function buildCatalog({
   fingerprint = scorerFingerprint(),
 } = {}) {
   if (!now) throw new Error('buildCatalog requires an explicit `now`')
-  const summaries = await discover({ token })
+  // Search is sorted by recent pushes and capped per query, so a quiet repo
+  // ages out of the results. Every repo with a conduct verdict is fetched by
+  // name, like the suite seeds, so the verdict keeps a catalog entry to attach
+  // to for as long as the repo exists.
+  const assessed = Object.keys(assessments?.assessments ?? {})
+  const summaries = await discover({ token, seeds: [...SEEDS, ...assessed] })
   const cache = new Map((previous?.repos ?? []).map((r) => [r.full_name.toLowerCase(), r]))
   // Cached content signals are only meaningful if the code that produced them
   // is the code running now. A scorer edit invalidates every one of them.

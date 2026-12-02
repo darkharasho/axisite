@@ -17,12 +17,12 @@
       "min": 70
     }
   ],
-  "generated_at": "2026-12-02T23:06:13.882Z",
+  "generated_at": "2026-12-02T23:14:19.599Z",
   "scorer_fingerprint": "829933f8e4bc64d4",
   "stats": {
-    "discovered": 717,
-    "reused": 654,
-    "enriched": 63,
+    "discovered": 719,
+    "reused": 716,
+    "enriched": 3,
     "deferred": 0,
     "failures": 0
   },
@@ -2748,6 +2748,81 @@
       "assessment": null
     },
     {
+      "full_name": "jsantorek/GW2-Alerts",
+      "name": "GW2-Alerts",
+      "owner": "jsantorek",
+      "html_url": "https://github.com/jsantorek/GW2-Alerts",
+      "description": "Public part of the resource addon publishing Nexus Events when game alert is pushed.",
+      "topics": [],
+      "language": "C++",
+      "stars": 1,
+      "archived": false,
+      "pushed_at": "2025-08-09T05:55:44Z",
+      "license": null,
+      "points": 45,
+      "band": "elevated",
+      "signals": [
+        {
+          "id": "injection",
+          "label": "Client injection or hooking",
+          "weight": 25,
+          "policy": "ua-third-party-programs",
+          "explain": "Loads code into the game process, typically via a proxy DLL or graphics hook.",
+          "evidence": [
+            "ships events_alerts.dll"
+          ]
+        },
+        {
+          "id": "unsigned_binaries",
+          "label": "Ships prebuilt binaries",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
+          "evidence": [
+            "release asset events_alerts.dll"
+          ]
+        },
+        {
+          "id": "stale_12m",
+          "label": "Slow maintenance (1-2 years)",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "No pushes in over a year.",
+          "evidence": [
+            "last push 16 months ago"
+          ]
+        },
+        {
+          "id": "no_license",
+          "label": "No license",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "No declared license, so redistribution and auditing terms are unclear.",
+          "evidence": [
+            "no license detected by GitHub"
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "1 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": {
+        "conduct": "assistive",
+        "advantage": "none",
+        "rationale": "Infrastructure rather than a tool a player reads: it republishes the game's own alerts as Nexus events for other addons to consume. What a consumer does with them is that addon's verdict, not this one's.",
+        "policy": "support-benign-tolerance",
+        "assessed_at": "2026-09-20"
+      }
+    },
+    {
       "full_name": "kerismith143/GSiege",
       "name": "GSiege",
       "owner": "kerismith143",
@@ -3739,6 +3814,71 @@
       ],
       "override": null,
       "assessment": null
+    },
+    {
+      "full_name": "ChrisnNg/GW2-Arcdps-Updater",
+      "name": "GW2-Arcdps-Updater",
+      "owner": "ChrisnNg",
+      "html_url": "https://github.com/ChrisnNg/GW2-Arcdps-Updater",
+      "description": "Downloads Arcdps d3d11.dll and renames it to dxgi.dll. For use with Reshade",
+      "topics": [],
+      "language": "Batchfile",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2025-09-08T06:00:28Z",
+      "license": null,
+      "points": 40,
+      "band": "moderate",
+      "signals": [
+        {
+          "id": "injection",
+          "label": "Client injection or hooking",
+          "weight": 25,
+          "policy": "ua-third-party-programs",
+          "explain": "Loads code into the game process, typically via a proxy DLL or graphics hook.",
+          "evidence": [
+            "matched \"d3d11\""
+          ]
+        },
+        {
+          "id": "stale_12m",
+          "label": "Slow maintenance (1-2 years)",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "No pushes in over a year.",
+          "evidence": [
+            "last push 15 months ago"
+          ]
+        },
+        {
+          "id": "no_license",
+          "label": "No license",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "No declared license, so redistribution and auditing terms are unclear.",
+          "evidence": [
+            "no license detected by GitHub"
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "0 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": {
+        "conduct": "none",
+        "advantage": "none",
+        "rationale": "Downloads and renames a DLL so arcdps and ReShade can coexist. It is installer plumbing and makes no claim on gameplay.",
+        "policy": "support-benign-tolerance",
+        "assessed_at": "2026-09-20"
+      }
     },
     {
       "full_name": "darkharasho/arcdps-axigear",
@@ -8134,7 +8274,7 @@
       "language": "Rust",
       "stars": 2,
       "archived": false,
-      "pushed_at": "2026-12-02T23:00:18Z",
+      "pushed_at": "2026-12-02T23:12:35Z",
       "license": "MIT",
       "points": 35,
       "band": "moderate",
@@ -8156,7 +8296,7 @@
           "policy": "support-own-risk",
           "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
           "evidence": [
-            "release asset axidps-1.0.26-setup.exe"
+            "release asset axidps-1.0.27-setup.exe"
           ]
         },
         {
@@ -19036,55 +19176,6 @@
       "assessment": null
     },
     {
-      "full_name": "Seres67/arcdps_logs_bot",
-      "name": "arcdps_logs_bot",
-      "owner": "Seres67",
-      "html_url": "https://github.com/Seres67/arcdps_logs_bot",
-      "description": "A discord bot that parses arcdps crashlogs",
-      "topics": [],
-      "language": "Rust",
-      "stars": 0,
-      "archived": false,
-      "pushed_at": "2025-11-21T07:59:18Z",
-      "license": "MIT",
-      "points": 15,
-      "band": "low",
-      "signals": [
-        {
-          "id": "unsigned_binaries",
-          "label": "Ships prebuilt binaries",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Releases contain executables or DLLs you must trust without building them yourself.",
-          "evidence": [
-            "release asset windows.exe"
-          ]
-        },
-        {
-          "id": "stale_12m",
-          "label": "Slow maintenance (1-2 years)",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "No pushes in over a year.",
-          "evidence": [
-            "last push 12 months ago"
-          ]
-        },
-        {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "0 stars"
-          ]
-        }
-      ],
-      "override": null,
-      "assessment": null
-    },
-    {
       "full_name": "Seres67/nexus_mouse_overlay",
       "name": "nexus_mouse_overlay",
       "owner": "Seres67",
@@ -22119,6 +22210,52 @@
       ],
       "override": null,
       "assessment": null
+    },
+    {
+      "full_name": "fodaveg/tyrian-companion-blish",
+      "name": "tyrian-companion-blish",
+      "owner": "fodaveg",
+      "html_url": "https://github.com/fodaveg/tyrian-companion-blish",
+      "description": "Blish HUD module that paints Tyrian Companion's Guild Wars 2 loot and price alerts over the game",
+      "topics": [],
+      "language": "C#",
+      "stars": 0,
+      "archived": false,
+      "pushed_at": "2026-10-06T10:14:53Z",
+      "license": null,
+      "points": 10,
+      "band": "low",
+      "signals": [
+        {
+          "id": "no_license",
+          "label": "No license",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "No declared license, so redistribution and auditing terms are unclear.",
+          "evidence": [
+            "no license detected by GitHub"
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "0 stars"
+          ]
+        }
+      ],
+      "override": null,
+      "assessment": {
+        "conduct": "assistive",
+        "advantage": "none",
+        "rationale": "The Blish HUD build of the same tool, assessed on the same terms: it notifies, and the player still performs every action by hand. The prices come from the official public API.",
+        "evidence": "loot and price alerts over the game",
+        "policy": "support-benign-tolerance",
+        "assessed_at": "2026-09-20"
+      }
     },
     {
       "full_name": "garettwong/gw26-jd-fo7jmd3nfo",
@@ -28242,7 +28379,7 @@
       "language": "Kotlin",
       "stars": 2,
       "archived": false,
-      "pushed_at": "2026-11-30T05:28:30Z",
+      "pushed_at": "2026-12-02T23:08:31Z",
       "license": "LGPL-3.0",
       "points": 5,
       "band": "low",
@@ -30799,6 +30936,16 @@
       "band": "low",
       "signals": [
         {
+          "id": "api_only",
+          "label": "Official API only",
+          "weight": -15,
+          "policy": "api-terms",
+          "explain": "Appears to use only the official Guild Wars 2 API, outside the game process.",
+          "evidence": [
+            "matched \"wiki.guildwars2.com/wiki/API\""
+          ]
+        },
+        {
           "id": "no_license",
           "label": "No license",
           "weight": 5,
@@ -30816,16 +30963,6 @@
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
             "1 stars"
-          ]
-        },
-        {
-          "id": "api_only",
-          "label": "Official API only",
-          "weight": -15,
-          "policy": "api-terms",
-          "explain": "Appears to use only the official Guild Wars 2 API, outside the game process.",
-          "evidence": [
-            "matched \"wiki.guildwars2.com/wiki/API\""
           ]
         }
       ],
@@ -31179,16 +31316,6 @@
       "band": "low",
       "signals": [
         {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "4 stars"
-          ]
-        },
-        {
           "id": "api_only",
           "label": "Official API only",
           "weight": -15,
@@ -31196,6 +31323,16 @@
           "explain": "Appears to use only the official Guild Wars 2 API, outside the game process.",
           "evidence": [
             "matched \"official Guild Wars 2 API\""
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "4 stars"
           ]
         }
       ],
@@ -31816,6 +31953,16 @@
       "band": "low",
       "signals": [
         {
+          "id": "api_only",
+          "label": "Official API only",
+          "weight": -15,
+          "policy": "api-terms",
+          "explain": "Appears to use only the official Guild Wars 2 API, outside the game process.",
+          "evidence": [
+            "matched \"official Guild Wars 2 API\""
+          ]
+        },
+        {
           "id": "no_license",
           "label": "No license",
           "weight": 5,
@@ -31833,16 +31980,6 @@
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
             "0 stars"
-          ]
-        },
-        {
-          "id": "api_only",
-          "label": "Official API only",
-          "weight": -15,
-          "policy": "api-terms",
-          "explain": "Appears to use only the official Guild Wars 2 API, outside the game process.",
-          "evidence": [
-            "matched \"official Guild Wars 2 API\""
           ]
         }
       ],
@@ -31920,16 +32057,6 @@
       "band": "low",
       "signals": [
         {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "1 stars"
-          ]
-        },
-        {
           "id": "api_only",
           "label": "Official API only",
           "weight": -15,
@@ -31937,6 +32064,16 @@
           "explain": "Appears to use only the official Guild Wars 2 API, outside the game process.",
           "evidence": [
             "matched \"official Guild Wars 2 API\""
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "1 stars"
           ]
         }
       ],
@@ -32021,16 +32158,6 @@
       "band": "low",
       "signals": [
         {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "0 stars"
-          ]
-        },
-        {
           "id": "api_only",
           "label": "Official API only",
           "weight": -15,
@@ -32038,6 +32165,16 @@
           "explain": "Appears to use only the official Guild Wars 2 API, outside the game process.",
           "evidence": [
             "matched \"official GW2 API\""
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "0 stars"
           ]
         }
       ],
@@ -32280,6 +32417,16 @@
       "band": "low",
       "signals": [
         {
+          "id": "api_only",
+          "label": "Official API only",
+          "weight": -15,
+          "policy": "api-terms",
+          "explain": "Appears to use only the official Guild Wars 2 API, outside the game process.",
+          "evidence": [
+            "matched \"official GW2 API\""
+          ]
+        },
+        {
           "id": "no_license",
           "label": "No license",
           "weight": 5,
@@ -32297,16 +32444,6 @@
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
             "0 stars"
-          ]
-        },
-        {
-          "id": "api_only",
-          "label": "Official API only",
-          "weight": -15,
-          "policy": "api-terms",
-          "explain": "Appears to use only the official Guild Wars 2 API, outside the game process.",
-          "evidence": [
-            "matched \"official GW2 API\""
           ]
         }
       ],
@@ -32360,16 +32497,6 @@
       "band": "low",
       "signals": [
         {
-          "id": "obscure",
-          "label": "Little public scrutiny",
-          "weight": 5,
-          "policy": "support-own-risk",
-          "explain": "Few stars, so few people have looked at the code.",
-          "evidence": [
-            "0 stars"
-          ]
-        },
-        {
           "id": "api_only",
           "label": "Official API only",
           "weight": -15,
@@ -32377,6 +32504,16 @@
           "explain": "Appears to use only the official Guild Wars 2 API, outside the game process.",
           "evidence": [
             "matched \"api.guildwars2.com\""
+          ]
+        },
+        {
+          "id": "obscure",
+          "label": "Little public scrutiny",
+          "weight": 5,
+          "policy": "support-own-risk",
+          "explain": "Few stars, so few people have looked at the code.",
+          "evidence": [
+            "0 stars"
           ]
         }
       ],
@@ -32461,6 +32598,16 @@
       "band": "low",
       "signals": [
         {
+          "id": "api_only",
+          "label": "Official API only",
+          "weight": -15,
+          "policy": "api-terms",
+          "explain": "Appears to use only the official Guild Wars 2 API, outside the game process.",
+          "evidence": [
+            "matched \"official Guild Wars 2 API\""
+          ]
+        },
+        {
           "id": "no_license",
           "label": "No license",
           "weight": 5,
@@ -32478,16 +32625,6 @@
           "explain": "Few stars, so few people have looked at the code.",
           "evidence": [
             "0 stars"
-          ]
-        },
-        {
-          "id": "api_only",
-          "label": "Official API only",
-          "weight": -15,
-          "policy": "api-terms",
-          "explain": "Appears to use only the official Guild Wars 2 API, outside the game process.",
-          "evidence": [
-            "matched \"official Guild Wars 2 API\""
           ]
         }
       ],

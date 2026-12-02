@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest'
 import { readFileSync } from 'node:fs'
 import { buildCatalog, CALLS_PER_REPO } from '../../scripts/catalog/build-catalog.mjs'
+import { SEEDS } from '../../scripts/catalog/discover.mjs'
 
 const NOW = new Date('2026-09-19T00:00:00Z')
 const facts = (full_name, over = {}) => ({
@@ -280,5 +281,18 @@ describe('conduct assessments', () => {
     // re-enrichment that cannot finish inside the API budget.
     const src = readFileSync('scripts/catalog/build-catalog.mjs', 'utf8')
     expect(src).toContain("['signals.mjs', 'score.mjs']")
+  })
+
+  it('fetches every repo with a conduct verdict by name, not only when search finds it', async () => {
+    // Search is sorted by recent pushes and capped per query, so a quiet repo
+    // ages out of the results. Its verdict would then point at nothing and the
+    // conduct-data test fails until someone notices.
+    let seeds
+    await buildCatalog({
+      ...deps,
+      discover: async (opts) => { seeds = opts.seeds; return found('a/clean') },
+      assessments: { assessments: { 'q/quiet': {}, 'r/rare': {} } },
+    })
+    expect(seeds).toEqual([...SEEDS, 'q/quiet', 'r/rare'])
   })
 })

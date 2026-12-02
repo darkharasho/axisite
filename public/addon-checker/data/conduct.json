@@ -17,22 +17,6 @@
       "policy": "ua-third-party-programs",
       "assessed_at": "2026-09-20"
     },
-    "BasaltRobinSky/guild-wars-2-trainer": {
-      "conduct": "substitutive",
-      "advantage": "strong",
-      "rationale": "A trainer removes the constraints play is made of. Invulnerability, movement speed and cooldowns are not information the player acts on - they are the mechanics the encounter consists of, suspended.",
-      "evidence": "god mode, infinite health, unlimited gold, teleport, speed hack, and instant skill cooldown",
-      "policy": "ua-modify-client",
-      "assessed_at": "2026-09-20"
-    },
-    "Coredelprotect/guild-wars-2-trainer": {
-      "conduct": "substitutive",
-      "advantage": "strong",
-      "rationale": "Same class as any other trainer: the listed features suspend the mechanics rather than inform the player about them. The educational-purposes disclaimer does not change what the described software does.",
-      "evidence": "god mode, unlimited money, cooldown hacks",
-      "policy": "ua-modify-client",
-      "assessed_at": "2026-09-20"
-    },
     "nika-qubit/Gamma": {
       "conduct": "substitutive",
       "advantage": "some",
@@ -46,14 +30,6 @@
       "advantage": "strong",
       "rationale": "Shows rather than instructs, so conduct stays assistive - but ESP draws player positions the client deliberately occludes, and a gear inspector reads builds the game does not expose. This is the axis-independence case: it issues no order and still confers a decisive edge.",
       "evidence": "ESP and gear inspector",
-      "policy": "ua-third-party-programs",
-      "assessed_at": "2026-09-20"
-    },
-    "x4c1/arcdps_esp": {
-      "conduct": "assistive",
-      "advantage": "some",
-      "rationale": "A client-side minimap built on arcdps draws positional information into the client. The description is too thin to support a stronger claim than that, so the grade stops at some - the repository name suggests more, but a name is not evidence.",
-      "evidence": "ArcDPS addon mini-map",
       "policy": "ua-third-party-programs",
       "assessed_at": "2026-09-20"
     },
@@ -129,14 +105,6 @@
       "policy": "support-benign-tolerance",
       "assessed_at": "2026-09-20"
     },
-    "FScaley/GW2-TP-Assistant": {
-      "conduct": "assistive",
-      "advantage": "none",
-      "rationale": "Presents flipping and crafting analysis over public trading post data. It informs a decision the player then makes and executes themselves, one click per action, and the data it reasons over is available to anyone through the official API.",
-      "evidence": "flipping + crafting karar destek araci",
-      "policy": "support-benign-tolerance",
-      "assessed_at": "2026-09-20"
-    },
     "Zerthox/arcdps-food-reminder": {
       "conduct": "assistive",
       "advantage": "none",
@@ -162,13 +130,6 @@
       "conduct": "assistive",
       "advantage": "none",
       "rationale": "The auto-attack in the name is the game's own attack chain, not automation - this is a Reffect display pack showing where in that chain the player is.",
-      "policy": "support-benign-tolerance",
-      "assessed_at": "2026-09-20"
-    },
-    "FScaley/GW2-CLE-Timer": {
-      "conduct": "assistive",
-      "advantage": "none",
-      "rationale": "Meta and boss event timers run on a fixed public schedule that is documented on the wiki and visible in-game. Presenting it more conveniently is not an information advantage.",
       "policy": "support-benign-tolerance",
       "assessed_at": "2026-09-20"
     },
