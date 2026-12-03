@@ -14,8 +14,8 @@
     "author": "darkharasho",
     "description": "TacO and Blish HUD marker packs in the game world: browse and install packs from the Blish HUD list, sort by downloads, toggle categories, and draw markers and trails in polished built-in themes or the packs' own art.",
     "repo": "darkharasho/axidps-marker-packs",
-    "version": "0.1.0",
-    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-marker-packs/v0.1.0/media/thumb.png"
+    "version": "0.2.0",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-marker-packs/v0.2.0/media/thumb.png"
   },
   {
     "id": "darkharasho.session-stats",
