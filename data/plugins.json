@@ -1,5 +1,13 @@
 [
   {
+    "id": "darkredbeard.boon-tracker",
+    "name": "Boon Tracker",
+    "author": "darkredbeard",
+    "description": "Your boons, big: each boon's icon with a countdown until your last stack runs out and your stack count, in one window you arrange. A speaker on each boon you choose says its name when it drops (\"Stability down\").",
+    "repo": "mutinylaboratories/axidps-boon-tracker",
+    "version": "1.1.0"
+  },
+  {
     "id": "darkharasho.death-recap",
     "name": "Death Recap",
     "author": "darkharasho",
@@ -14,8 +22,8 @@
     "author": "darkharasho",
     "description": "TacO and Blish HUD marker packs in the game world: browse and install packs from the Blish HUD list, sort by downloads, toggle categories, and draw markers and trails in polished built-in themes or the packs' own art.",
     "repo": "darkharasho/axidps-marker-packs",
-    "version": "0.2.0",
-    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-marker-packs/v0.2.0/media/thumb.png"
+    "version": "0.2.1",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-marker-packs/v0.2.1/media/thumb.png"
   },
   {
     "id": "darkharasho.session-stats",
@@ -49,8 +57,8 @@
     "author": "darkharasho",
     "description": "A small compass that points to your commander with the distance and height, and rings over downed squad mates in the world.",
     "repo": "darkharasho/axidps-tag-compass",
-    "version": "0.1.3",
-    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-tag-compass/v0.1.3/media/thumb.png"
+    "version": "0.1.4",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-tag-compass/v0.1.4/media/thumb.png"
   },
   {
     "id": "darkharasho.team-breakdown",
