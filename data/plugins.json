@@ -8,6 +8,15 @@
     "version": "1.1.0"
   },
   {
+    "id": "darkharasho.conditions",
+    "name": "Conditions",
+    "author": "darkharasho",
+    "description": "Your squad by condition: who put out how much chill, cripple, immobilize and more, as seconds or stacks applied, or condition damage. Pick the conditions each window shows.",
+    "repo": "darkharasho/axidps-conditions",
+    "version": "0.1.0",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-conditions/v0.1.0/media/thumb.png"
+  },
+  {
     "id": "darkharasho.death-recap",
     "name": "Death Recap",
     "author": "darkharasho",
@@ -22,8 +31,8 @@
     "author": "darkharasho",
     "description": "TacO and Blish HUD marker packs in the game world: browse and install packs from the Blish HUD list, sort by downloads, toggle categories, and draw markers and trails in polished built-in themes or the packs' own art.",
     "repo": "darkharasho/axidps-marker-packs",
-    "version": "0.2.1",
-    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-marker-packs/v0.2.1/media/thumb.png"
+    "version": "0.2.2",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-marker-packs/v0.2.2/media/thumb.png"
   },
   {
     "id": "darkharasho.session-stats",
@@ -31,8 +40,8 @@
     "author": "darkharasho",
     "description": "Your WvW, PvP and wallet stats as this session | lifetime, from the GW2 API: pick the rows you want (kills, deaths, KDR, ranks, wins, gold, karma and more), with kills and deaths counted live between API reads.",
     "repo": "darkharasho/axidps-session-stats",
-    "version": "0.3.0",
-    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-session-stats/v0.3.0/media/thumb.png"
+    "version": "0.3.2",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-session-stats/v0.3.2/media/thumb.png"
   },
   {
     "id": "darkharasho.stab-watch",
@@ -66,7 +75,7 @@
     "author": "darkharasho",
     "description": "Shows how many players fought this fight, by squad, allies and each enemy team, and how many of each specialization.",
     "repo": "darkharasho/axidps-team-breakdown",
-    "version": "0.1.4"
+    "version": "0.2.0"
   },
   {
     "id": "darkharasho.wvw-timers",
