@@ -1,5 +1,29 @@
 [
   {
+    "id": "darkharasho.abyss-theme",
+    "name": "Abyss theme",
+    "author": "darkharasho",
+    "description": "Deep navy water with a soft teal glow.",
+    "repo": "darkharasho/axidps-abyss-theme",
+    "version": "1.0.0"
+  },
+  {
+    "id": "darkharasho.amber-theme",
+    "name": "Amber theme",
+    "author": "darkharasho",
+    "description": "Honey-coloured glass bars on near-black, with uppercase titles.",
+    "repo": "darkharasho/axidps-amber-theme",
+    "version": "1.0.0"
+  },
+  {
+    "id": "darkharasho.arcade-theme",
+    "name": "Arcade theme",
+    "author": "darkharasho",
+    "description": "Yellow on black in a mono font, with square corners, like an old arcade cabinet.",
+    "repo": "darkharasho/axidps-arcade-theme",
+    "version": "1.0.0"
+  },
+  {
     "id": "darkredbeard.boon-tracker",
     "name": "Boon Tracker",
     "author": "darkredbeard",
@@ -17,6 +41,14 @@
     "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-conditions/v0.1.0/media/thumb.png"
   },
   {
+    "id": "darkharasho.cyber-theme",
+    "name": "Cyber theme",
+    "author": "darkharasho",
+    "description": "Cyan on dark blue with a magenta line under the title.",
+    "repo": "darkharasho/axidps-cyber-theme",
+    "version": "1.0.0"
+  },
+  {
     "id": "darkharasho.death-recap",
     "name": "Death Recap",
     "author": "darkharasho",
@@ -26,6 +58,22 @@
     "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-death-recap/v0.1.9/media/thumb.png"
   },
   {
+    "id": "darkharasho.dusk-theme",
+    "name": "Dusk theme",
+    "author": "darkharasho",
+    "description": "A violet evening sky with a coral-to-pink glow along the window edge.",
+    "repo": "darkharasho/axidps-dusk-theme",
+    "version": "1.0.0"
+  },
+  {
+    "id": "darkharasho.frostbite-theme",
+    "name": "Frostbite theme",
+    "author": "darkharasho",
+    "description": "Black with burning ice-blue bars. Your own row burns brightest.",
+    "repo": "darkharasho/axidps-frostbite-theme",
+    "version": "1.0.0"
+  },
+  {
     "id": "darkharasho.markers",
     "name": "Marker Packs",
     "author": "darkharasho",
@@ -33,6 +81,62 @@
     "repo": "darkharasho/axidps-marker-packs",
     "version": "0.2.2",
     "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-marker-packs/v0.2.2/media/thumb.png"
+  },
+  {
+    "id": "darkharasho.paper-theme",
+    "name": "Paper theme",
+    "author": "darkharasho",
+    "description": "Clean white with a red accent. Easy to read on bright maps.",
+    "repo": "darkharasho/axidps-paper-theme",
+    "version": "1.0.0"
+  },
+  {
+    "id": "darkharasho.parchment-theme",
+    "name": "Parchment theme",
+    "author": "darkharasho",
+    "description": "Dark ink on old paper with Cinzel titles. Easy to read on bright maps.",
+    "repo": "darkharasho/axidps-parchment-theme",
+    "version": "1.0.0"
+  },
+  {
+    "id": "darkharasho.reef-theme",
+    "name": "Reef theme",
+    "author": "darkharasho",
+    "description": "Warm coral bars on sea green.",
+    "repo": "darkharasho/axidps-reef-theme",
+    "version": "1.0.0"
+  },
+  {
+    "id": "darkharasho.ring-cursors",
+    "name": "Ring cursors",
+    "author": "darkharasho",
+    "description": "A glowing ring cursor with a see-through tinted fill and a tiny centre point, so you can always find your mouse in a busy fight. Six colours: white, yellow, cyan, red, green and magenta.",
+    "repo": "darkharasho/axidps-ring-cursors",
+    "version": "1.0.0"
+  },
+  {
+    "id": "darkharasho.rosewood-theme",
+    "name": "Rosewood theme",
+    "author": "darkharasho",
+    "description": "Deep red wood with rose highlights and carved Cinzel titles.",
+    "repo": "darkharasho/axidps-rosewood-theme",
+    "version": "1.0.0"
+  },
+  {
+    "id": "darkharasho.royal-theme",
+    "name": "Royal theme",
+    "author": "darkharasho",
+    "description": "Black with burning gold bars and Cinzel titles. Your own row burns brightest.",
+    "repo": "darkharasho/axidps-royal-theme",
+    "version": "1.0.0"
+  },
+  {
+    "id": "darkharasho.sage-theme",
+    "name": "Sage theme",
+    "author": "darkharasho",
+    "description": "A soft green-grey light theme. Easy to read on bright maps.",
+    "repo": "darkharasho/axidps-sage-theme",
+    "version": "1.0.0"
   },
   {
     "id": "darkharasho.session-stats",
@@ -53,6 +157,14 @@
     "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-stab-watch/v0.1.4/media/thumb.png"
   },
   {
+    "id": "darkharasho.synthwave-theme",
+    "name": "Synthwave theme",
+    "author": "darkharasho",
+    "description": "Pink and violet neon with a three-colour glow along the window edge.",
+    "repo": "darkharasho/axidps-synthwave-theme",
+    "version": "1.0.0"
+  },
+  {
     "id": "darkharasho.tag-colours",
     "name": "Tag Colours",
     "author": "darkharasho",
@@ -66,8 +178,8 @@
     "author": "darkharasho",
     "description": "A small compass that points to your commander with the distance and height, and rings over downed squad mates in the world.",
     "repo": "darkharasho/axidps-tag-compass",
-    "version": "0.1.4",
-    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-tag-compass/v0.1.4/media/thumb.png"
+    "version": "0.1.5",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-tag-compass/v0.1.5/media/thumb.png"
   },
   {
     "id": "darkharasho.team-breakdown",
@@ -76,6 +188,22 @@
     "description": "Shows how many players fought this fight, by squad, allies and each enemy team, and how many of each specialization.",
     "repo": "darkharasho/axidps-team-breakdown",
     "version": "0.2.0"
+  },
+  {
+    "id": "darkharasho.tide-theme",
+    "name": "Tide theme",
+    "author": "darkharasho",
+    "description": "See-through slate blue with thin line bars, so more of the game shows through.",
+    "repo": "darkharasho/axidps-tide-theme",
+    "version": "1.0.0"
+  },
+  {
+    "id": "darkharasho.venom-theme",
+    "name": "Venom theme",
+    "author": "darkharasho",
+    "description": "Black with burning green bars. Your own row burns brightest.",
+    "repo": "darkharasho/axidps-venom-theme",
+    "version": "1.0.0"
   },
   {
     "id": "darkharasho.wvw-timers",
