@@ -32,6 +32,15 @@
     "version": "1.1.0"
   },
   {
+    "id": "darkharasho.combat-text",
+    "name": "Combat Text",
+    "author": "darkharasho",
+    "description": "Scrolling combat text beside your character: damage you deal and take, condition ticks, healing and barrier, blocks and evades. Filters, merged repeat hits, two layouts, and size, height and speed settings.",
+    "repo": "darkharasho/axidps-combat-text",
+    "version": "0.1.0",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-combat-text/v0.1.0/media/thumb.png"
+  },
+  {
     "id": "darkharasho.conditions",
     "name": "Conditions",
     "author": "darkharasho",
@@ -105,6 +114,15 @@
     "description": "Warm coral bars on sea green.",
     "repo": "darkharasho/axidps-reef-theme",
     "version": "1.0.0"
+  },
+  {
+    "id": "darkharasho.res-utility",
+    "name": "Res Utility",
+    "author": "darkharasho",
+    "description": "Who in your squad cast Illusion of Life, Battle Standard or Spirit of Nature, how many downed squad mates each cast reached, and how many stayed up. See how your res casts compare.",
+    "repo": "darkharasho/axidps-res-utility",
+    "version": "0.1.0",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-res-utility/v0.1.0/media/thumb.png"
   },
   {
     "id": "darkharasho.ring-cursors",
@@ -195,6 +213,14 @@
     "author": "darkharasho",
     "description": "See-through slate blue with thin line bars, so more of the game shows through.",
     "repo": "darkharasho/axidps-tide-theme",
+    "version": "1.0.0"
+  },
+  {
+    "id": "darkharasho.tyria-cursors",
+    "name": "Tyria cursors",
+    "author": "darkharasho",
+    "description": "Flat, sharp redraws of the game's own cursors: same shapes and colours, a dark outline and one soft highlight, crisp up to 128 pixels. The main pointer also comes in white, silver, blue, purple and pink.",
+    "repo": "darkharasho/axidps-tyria-cursors",
     "version": "1.0.0"
   },
   {
