@@ -37,8 +37,8 @@
     "author": "darkharasho",
     "description": "Scrolling combat text beside your character: damage you deal and take, condition ticks, healing and barrier, blocks and evades. Filters, merged repeat hits, two layouts, and size, height and speed settings.",
     "repo": "darkharasho/axidps-combat-text",
-    "version": "0.1.0",
-    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-combat-text/v0.1.0/media/thumb.png"
+    "version": "0.3.1",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-combat-text/v0.3.1/media/thumb.png"
   },
   {
     "id": "darkharasho.conditions",
@@ -92,6 +92,14 @@
     "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-marker-packs/v0.2.2/media/thumb.png"
   },
   {
+    "id": "heroiclarvy.my-theme-theme",
+    "name": "Necro",
+    "author": "HeroicLarvy",
+    "description": "Necro, a theme made with the AxiDPS theme editor.",
+    "repo": "HeroicLarvy/axidps-my-theme-theme",
+    "version": "1.0.0"
+  },
+  {
     "id": "darkharasho.paper-theme",
     "name": "Paper theme",
     "author": "darkharasho",
@@ -128,9 +136,9 @@
     "id": "darkharasho.ring-cursors",
     "name": "Ring cursors",
     "author": "darkharasho",
-    "description": "A glowing ring cursor with a see-through tinted fill and a tiny centre point, so you can always find your mouse in a busy fight. Six colours: white, yellow, cyan, red, green and magenta.",
+    "description": "Turns every game cursor into a glowing ring, coloured by what it does: red to attack, green for friendly, gold to interact and talk. A see-through tinted fill and a tiny centre point help you find your mouse in a busy fight. Six pointer colours.",
     "repo": "darkharasho/axidps-ring-cursors",
-    "version": "1.0.0"
+    "version": "2.0.1"
   },
   {
     "id": "darkharasho.rosewood-theme",
