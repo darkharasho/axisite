@@ -32,13 +32,21 @@
     "version": "1.1.0"
   },
   {
+    "id": "skavok.my-theme-theme",
+    "name": "BreakNthemes",
+    "author": "skavok",
+    "description": "BreakNthemes, a theme made with the AxiDPS theme editor.",
+    "repo": "skavok/axidps-my-theme-theme",
+    "version": "1.0.0"
+  },
+  {
     "id": "darkharasho.combat-text",
     "name": "Combat Text",
     "author": "darkharasho",
     "description": "Scrolling combat text beside your character: damage you deal and take, condition ticks, healing and barrier, blocks and evades. Filters, merged repeat hits, two layouts, and size, height and speed settings.",
     "repo": "darkharasho/axidps-combat-text",
-    "version": "0.3.1",
-    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-combat-text/v0.3.1/media/thumb.png"
+    "version": "0.3.2",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-combat-text/v0.3.2/media/thumb.png"
   },
   {
     "id": "darkharasho.conditions",
@@ -46,8 +54,8 @@
     "author": "darkharasho",
     "description": "Your squad by condition: who put out how much chill, cripple, immobilize and more, as seconds or stacks applied, or condition damage. Pick the conditions each window shows.",
     "repo": "darkharasho/axidps-conditions",
-    "version": "0.1.0",
-    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-conditions/v0.1.0/media/thumb.png"
+    "version": "0.2.0",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-conditions/v0.2.0/media/thumb.png"
   },
   {
     "id": "darkharasho.cyber-theme",
@@ -129,8 +137,8 @@
     "author": "darkharasho",
     "description": "Who in your squad cast Illusion of Life, Battle Standard or Spirit of Nature, how many downed squad mates each cast reached, and how many stayed up. See how your res casts compare.",
     "repo": "darkharasho/axidps-res-utility",
-    "version": "0.1.0",
-    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-res-utility/v0.1.0/media/thumb.png"
+    "version": "0.2.0",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-res-utility/v0.2.0/media/thumb.png"
   },
   {
     "id": "darkharasho.ring-cursors",
@@ -179,8 +187,8 @@
     "author": "darkharasho",
     "description": "Shows who in your group has stability and aegis right now, and warns when your group loses its stability in a fight.",
     "repo": "darkharasho/axidps-stab-watch",
-    "version": "0.1.4",
-    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-stab-watch/v0.1.4/media/thumb.png"
+    "version": "0.2.0",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-stab-watch/v0.2.0/media/thumb.png"
   },
   {
     "id": "darkharasho.synthwave-theme",
@@ -213,7 +221,7 @@
     "author": "darkharasho",
     "description": "Shows how many players fought this fight, by squad, allies and each enemy team, and how many of each specialization.",
     "repo": "darkharasho/axidps-team-breakdown",
-    "version": "0.2.0"
+    "version": "0.3.0"
   },
   {
     "id": "darkharasho.tide-theme",

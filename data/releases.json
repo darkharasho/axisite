@@ -17,17 +17,17 @@
   "darkharasho/axiam": {
     "tag": "v1.5.4",
     "publishedAt": "2026-11-15T04:04:16Z",
-    "downloads": 150
+    "downloads": 155
   },
   "darkharasho/axibridge": {
     "tag": "v3.35.0",
     "publishedAt": "2026-12-06T03:20:29Z",
-    "downloads": 465
+    "downloads": 556
   },
   "darkharasho/axiforge": {
     "tag": "v1.7.8",
     "publishedAt": "2026-12-08T14:40:18Z",
-    "downloads": 33
+    "downloads": 40
   },
   "darkharasho/axilog": {
     "tag": "v1.26.0",
@@ -37,12 +37,12 @@
   "darkharasho/axiom": {
     "tag": "v0.11.0",
     "publishedAt": "2026-12-08T21:20:57Z",
-    "downloads": 206
+    "downloads": 373
   },
   "darkharasho/axipulse": {
     "tag": "v0.5.3",
     "publishedAt": "2026-12-02T09:11:27Z",
-    "downloads": 36
+    "downloads": 37
   },
   "darkharasho/axiroster": {
     "tag": "v1.7.2",
@@ -65,8 +65,8 @@
     "downloads": 0
   },
   "darkharasho/axidps": {
-    "tag": "v1.3.18",
-    "publishedAt": "2026-12-09T20:08:08Z",
-    "downloads": 51
+    "tag": "v1.6.2",
+    "publishedAt": "2026-12-10T22:27:21Z",
+    "downloads": 36
   }
 }
