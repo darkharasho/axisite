@@ -29,7 +29,7 @@
     "author": "darkredbeard",
     "description": "Your boons, big: each boon's icon with a countdown until your last stack runs out and your stack count, in one window you arrange. A speaker on each boon you choose says its name when it drops (\"Stability down\").",
     "repo": "mutinylaboratories/axidps-boon-tracker",
-    "version": "1.1.0"
+    "version": "1.2.0"
   },
   {
     "id": "skavok.my-theme-theme",
@@ -56,6 +56,14 @@
     "repo": "darkharasho/axidps-conditions",
     "version": "0.2.0",
     "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-conditions/v0.2.0/media/thumb.png"
+  },
+  {
+    "id": "darkredbeard.cutlass-cursors",
+    "name": "Cutlass Cursors",
+    "author": "Mutiny Laboratories",
+    "description": "A pirate cutlass for your pointer in steel, gold, crimson or pink, each plain or with a glow. You click with the very tip of the blade: the tip is the hotspot, and every size from 32 to 128 pixels has its own picture, so nothing is scaled or blurred. Eight pointer colours.",
+    "repo": "mutinylaboratories/axidps-cutlass-cursors",
+    "version": "1.1.0"
   },
   {
     "id": "darkharasho.cyber-theme",
