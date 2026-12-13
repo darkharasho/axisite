@@ -145,8 +145,8 @@
     "author": "darkharasho",
     "description": "Who in your squad cast Illusion of Life, Battle Standard or Spirit of Nature, how many downed squad mates each cast reached, and how many stayed up. See how your res casts compare.",
     "repo": "darkharasho/axidps-res-utility",
-    "version": "0.2.0",
-    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-res-utility/v0.2.0/media/thumb.png"
+    "version": "0.3.0",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-res-utility/v0.3.0/media/thumb.png"
   },
   {
     "id": "darkharasho.ring-cursors",
