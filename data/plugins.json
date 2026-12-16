@@ -24,6 +24,15 @@
     "version": "1.0.0"
   },
   {
+    "id": "darkharasho.axiforge-guild-comps",
+    "name": "AxiForge Guild Comps",
+    "author": "darkharasho",
+    "description": "Your guild's active AxiForge comps in a hub page. Opens on the build for the character you're playing and shows where your traits, skills and gear differ from it, live as you swap.",
+    "repo": "darkharasho/axidps-guild-comps",
+    "version": "0.1.0",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-guild-comps/v0.1.0/media/thumb.png"
+  },
+  {
     "id": "darkredbeard.boon-tracker",
     "name": "Boon Tracker",
     "author": "darkredbeard",
