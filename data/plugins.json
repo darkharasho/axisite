@@ -117,6 +117,14 @@
     "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-marker-packs/v0.2.2/media/thumb.png"
   },
   {
+    "id": "georgewashere.my-theme-theme",
+    "name": "My theme",
+    "author": "GeorgeWashere",
+    "description": "My theme, a theme made with the AxiDPS theme editor.",
+    "repo": "GeorgeWashere/axidps-my-theme-theme",
+    "version": "1.0.0"
+  },
+  {
     "id": "heroiclarvy.my-theme-theme",
     "name": "Necro",
     "author": "HeroicLarvy",
