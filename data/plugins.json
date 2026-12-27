@@ -215,6 +215,15 @@
     "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-session-stats/v0.3.2/media/thumb.png"
   },
   {
+    "id": "darkharasho.siege-watch",
+    "name": "Siege Watch",
+    "author": "darkharasho",
+    "description": "See who on your side is throwing siege in WvW, as it happens, in a fight or not: who, which siege and how long ago. Allies outside your squad stay unnamed, and enemy siege is never shown. Needs AxiDPS 1.7.17.",
+    "repo": "darkharasho/axidps-siege-watch",
+    "version": "0.1.0",
+    "thumbnail": "https://raw.githubusercontent.com/darkharasho/axidps-siege-watch/v0.1.0/media/thumb.png"
+  },
+  {
     "id": "darkharasho.stab-watch",
     "name": "Stab Watch",
     "author": "darkharasho",

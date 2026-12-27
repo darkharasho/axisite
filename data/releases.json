@@ -2,7 +2,7 @@
   "darkharasho/arcdps-axipulse": {
     "tag": "v0.5.8",
     "publishedAt": "2026-12-24T09:19:58Z",
-    "downloads": 1
+    "downloads": 2
   },
   "darkharasho/arcdps-player-outline": {
     "tag": "v0.4.18",
@@ -17,17 +17,17 @@
   "darkharasho/axiam": {
     "tag": "v1.5.4",
     "publishedAt": "2026-11-15T04:04:16Z",
-    "downloads": 243
+    "downloads": 246
   },
   "darkharasho/axibridge": {
     "tag": "v3.37.0",
     "publishedAt": "2026-12-24T09:24:39Z",
-    "downloads": 164
+    "downloads": 267
   },
   "darkharasho/axiforge": {
     "tag": "v1.7.9",
     "publishedAt": "2026-12-15T09:36:29Z",
-    "downloads": 54
+    "downloads": 58
   },
   "darkharasho/axilog": {
     "tag": "v1.28.0",
@@ -37,17 +37,17 @@
   "darkharasho/axiom": {
     "tag": "v0.11.0",
     "publishedAt": "2026-12-08T21:20:57Z",
-    "downloads": 2596
+    "downloads": 2753
   },
   "darkharasho/axipulse": {
     "tag": "v0.5.4",
     "publishedAt": "2026-12-24T09:27:38Z",
-    "downloads": 10
+    "downloads": 12
   },
   "darkharasho/axiroster": {
     "tag": "v1.7.2",
     "publishedAt": "2026-12-06T01:41:18Z",
-    "downloads": 58
+    "downloads": 59
   },
   "darkharasho/axistream": {
     "tag": "v1.2.4",
@@ -57,7 +57,7 @@
   "darkharasho/axivale": {
     "tag": "v1.7.1",
     "publishedAt": "2026-12-24T09:21:39Z",
-    "downloads": 7
+    "downloads": 8
   },
   "darkharasho/axi-design": {
     "tag": "v1.13.0",
@@ -65,8 +65,8 @@
     "downloads": 0
   },
   "darkharasho/axidps": {
-    "tag": "v1.7.11",
-    "publishedAt": "2026-12-25T09:07:04Z",
-    "downloads": 154
+    "tag": "v1.7.17",
+    "publishedAt": "2026-12-27T05:32:09Z",
+    "downloads": 100
   }
 }
